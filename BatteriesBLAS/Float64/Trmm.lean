@@ -450,7 +450,7 @@ public theorem getElem_trmm_upper (d : Diag) (α : Float) (A : Mat m m) (B : Mat
     funext t ht s
     rw [getElem!_scaledCol α B (by lia) h.2, getElem!_pos A.data _ (A.index_lt h.1 (by lia))]
     rfl
-  · rfl
+  · simp only [↓reduceIte]
 
 /--
 Element `(i, j)` of `trmm .lower d α A B` is `0` when `α = 0`, and otherwise
@@ -473,7 +473,7 @@ public theorem getElem_trmm_lower (d : Diag) (α : Float) (A : Mat m m) (B : Mat
     funext t ht s
     rw [getElem!_scaledCol α B (by lia) h.2, getElem!_pos A.data _ (A.index_lt h.1 (by lia))]
     rfl
-  · rfl
+  · simp only [↓reduceIte]
 
 /-! ## `trmmT` -/
 
