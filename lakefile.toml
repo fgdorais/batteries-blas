@@ -16,8 +16,9 @@ rev = "nightly-testing"
 # the two can be imported together.
 [[require]]
 name = "batteries"
-git = "https://github.com/leanprover-community/batteries"
-rev = "nightly-testing"
+git = "https://github.com/leanprover/downstream-lean4"
+rev = "green"
+subDir = "batteries"
 
 # Complex floating-point numbers, for the complex routines. A Batteries cell too, so it follows
 # the same branches: `main` here, `nightly-testing` on the `nightly-testing` branch.
