@@ -9,21 +9,21 @@ leanOptions = { linter.missingDocs = true, linter.extra = true }
 [[require]]
 name = "lean4-scalar-arrays"
 git = "https://github.com/fgdorais/lean4-scalar-arrays"
-rev = "nightly-testing"
+rev = "v2.0.0"
 
 # As a Batteries cell, it builds against Batteries: `main` here, `nightly-testing` on the
 # `nightly-testing` branch. `BatteriesBLASCompat` checks that the two can be imported together.
 [[require]]
 name = "batteries"
 git = "https://github.com/leanprover-community/batteries"
-rev = "nightly-testing"
+rev = "main"
 
 # Complex floating-point numbers, for the complex routines. A Batteries cell too, so it follows
 # the same branches: `main` here, `nightly-testing` on the `nightly-testing` branch.
 [[require]]
 name = "batteries-complex-float"
 git = "https://github.com/fgdorais/batteries-complex-float"
-rev = "nightly-testing"
+rev = "main"
 
 [[lean_lib]]
 name = "BatteriesBLAS"
