@@ -11,12 +11,14 @@ name = "lean4-scalar-arrays"
 git = "https://github.com/fgdorais/lean4-scalar-arrays"
 rev = "nightly-testing"
 
-# As a Batteries cell, it builds against Batteries: `main` here, `nightly-testing` on the
-# `nightly-testing` branch. `BatteriesBLASCompat` checks that the two can be imported together.
+# As a Batteries cell, it builds against Batteries: `main` here, and the copy of Batteries in
+# leanprover/downstream-lean4 on the `nightly-testing` branch. `BatteriesBLASCompat` checks that
+# the two can be imported together.
 [[require]]
 name = "batteries"
-git = "https://github.com/leanprover-community/batteries"
-rev = "nightly-testing"
+git = "https://github.com/leanprover/downstream-lean4"
+rev = "green"
+subDir = "batteries"
 
 # Complex floating-point numbers, for the complex routines. A Batteries cell too, so it follows
 # the same branches: `main` here, `nightly-testing` on the `nightly-testing` branch.
