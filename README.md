@@ -410,8 +410,9 @@ with it. It depends on lean4-scalar-arrays, pinned to an exact release, on Batte
 [batteries-complex-float](https://github.com/fgdorais/batteries-complex-float), another Batteries
 cell, for the complex routines. `BatteriesBLASCompat` imports all of them, so that a clash of
 names fails the build. The `main` branch builds against Batteries `main` and its Lean toolchain,
-and the `nightly-testing` branch against Batteries `nightly-testing` and its Lean nightly. For
-now, `main` pins Batteries to the commit that batteries-complex-float pins, which has
+and the `nightly-testing` branch against the copy of Batteries in
+[leanprover/downstream-lean4](https://github.com/leanprover/downstream-lean4) and its Lean
+nightly. For now, `main` pins Batteries to the commit that batteries-complex-float pins, which has
 `Float.copySign`. Releases are tagged `vX.Y.Z`. Add
 one to your `lakefile.toml`, or `main` for the latest changes:
 
