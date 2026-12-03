@@ -94,7 +94,8 @@ as `dsdot` and `sdsdot`, are hand-written in `BatteriesBLAS/Mixed.lean`, with th
   Batteries, required (but not imported) as a Batteries cell, and no C code of its own.
   `scripts/cblas_bench.c` is only a benchmark.
 - The workflows follow the Batteries cell template: the toolchain of `main` follows Batteries
-  `main`, and that of `nightly-testing` follows Batteries `nightly-testing`.
+  `main`, and that of `nightly-testing` follows the `green` branch of
+  leanprover/downstream-lean4.
 
 ## Naming
 
