@@ -60,13 +60,13 @@ public def main (args : List String) : IO Unit := do
           | {g (2 * tlT.time)} | {g sl.time} | {g y2u.time} |"
       | _ => pure ()
     IO.println "\n`gemm` of square matrices, in GFLOP/s.\n"
-    IO.println "| Size | gemm | gemmTN | gemmtr, lower |"
-    IO.println "|--:|--:|--:|--:|"
+    IO.println "| Size | gemm | gemmNaive |"
+    IO.println "|--:|--:|--:|"
     for (rs, flops) in gemm, m in gemmSizes do
       let g (t : Float) := fmt (flops.toFloat / (t * 1e6))
       match rs with
-      | [g₁, tn, tr] =>
-        IO.println s!"| {m} | {g g₁.time} | {g tn.time} | {g (2 * tr.time)} |"
+      | [g₁, nv] =>
+        IO.println s!"| {m} | {g g₁.time} | {g nv.time} |"
       | _ => pure ()
     IO.println "\nThe rest of Level 3 on square matrices, in GFLOP/s.\n"
     IO.println "| Size | syrk, lower | syrkT, lower | trsm, lower | trsmRight, upper \

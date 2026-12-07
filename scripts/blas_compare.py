@@ -38,7 +38,7 @@ def flops(name):
         return 2 * int(m.group(2)) ** 2 * int(m.group(3))
     if m and m.group(1) in ("trsv", "trsvT"):
         return int(m.group(2)) ** 2 * int(m.group(3))
-    m = re.fullmatch(r"gemm(?:TN)? (\d+)(?: / gemm)?", name)
+    m = re.fullmatch(r"gemm(?:TN|Naive)? (\d+)(?: / gemm)?", name)
     if m:
         return 2 * int(m.group(1)) ** 3
     m = re.fullmatch(r"(\w+) (?:lower|upper) (\d+)(, 2 m³ operations|, half the operations)?"

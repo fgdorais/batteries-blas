@@ -58,7 +58,7 @@ def level2Sizes : List Nat := [512]
 def level3Sizes : List Nat := [512]
 
 /-- The sizes of the `gemm` benchmarks. -/
-def gemmSizes : List Nat := [512, 1024]
+def gemmSizes : List Nat := [512, 1024, 2048]
 
 /--
 A baseline for the harness: a plain read-only loop over a `Float64Array` of `n` elements, against

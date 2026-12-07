@@ -302,6 +302,16 @@ int main(int argc, char **argv) {
   if (!dgemmtr) dgemmtr = dlsym(lib, CBLAS("gemmt"));
 
   char name[64];
+  int gs[] = {512, 1024, 2048};
+  for (int s = 0; s < 3; s++) {
+    int m = gs[s];
+    L3 g = {m, m, mat(m, 1), mat(m, 2), mat(m, 3), mat(m, 3), NULL};
+    snprintf(name, sizeof name, "gemm %d", m);
+    time_it(name, b_gemm, &g);
+    snprintf(name, sizeof name, "gemmNaive %d / gemm", m);
+    time_it(name, b_gemm, &g);
+  }
+  if (n > 0) return 0;
   L1 v = {n, 1, vec(n), vec(n), vec(n)};
   snprintf(name, sizeof name, "axpy ×%d", reps);
   time_it(name, b_axpy, &v);

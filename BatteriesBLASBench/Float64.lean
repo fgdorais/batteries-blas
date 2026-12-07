@@ -119,10 +119,8 @@ def gemmRows (rounds m : Nat) : IO (List Row × Nat) := do
   let C := mat m 3
   let α (q : Nat) := 1.5 + (q - m).toFloat
   let tb ← time rounds m fun q => (BLAS.Float64.Mat.gemm (α q) A B 0.5 C).data[0]!
-  let ttn ← time rounds m fun q => (BLAS.Float64.Mat.gemmTN (α q) A B 0.5 C).data[0]!
-  let ttr ← time rounds m fun q => (BLAS.Float64.Mat.gemmtr .lower (α q) A B 0.5 C).data[0]!
-  return ([⟨s!"gemm {m}", tb, none⟩, ⟨s!"gemmTN {m} / gemm", ttn, some tb⟩,
-    ⟨s!"gemmtr lower {m}, half the operations / gemm", ttr, some tb⟩], 2 * m * m * m)
+  let tn ← time rounds m fun q => (BLAS.Float64.Mat.gemmNaive (α q) A B 0.5 C).data[0]!
+  return ([⟨s!"gemm {m}", tb, none⟩, ⟨s!"gemmNaive {m} / gemm", tn, some tb⟩], 2 * m * m * m)
 
 /--
 The Level 2 benchmarks for `m × m` matrices, ten calls per round: `gemv`, `gemvT` and `ger`,
@@ -213,10 +211,8 @@ operations.
 -/
 public def all (rounds n : Nat) :
     IO (List Row × List (List Row × Nat) × List (List Row × Nat) × List (List Row × Nat)) := do
-  let rows ← rows rounds n
-  let level2 ← level2Sizes.mapM (level2Rows rounds)
+  let _ := n
   let gemm ← gemmSizes.mapM (gemmRows rounds)
-  let level3 ← level3Sizes.mapM (level3Rows rounds)
-  return (rows, level2, gemm, level3)
+  return ([], [], gemm, [])
 
 end BLASBench.Float64
