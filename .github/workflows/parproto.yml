@@ -1,0 +1,48 @@
+name: Parallel gemm prototype
+
+# Throwaway: times the Task-based column-block gemm prototype on the bench runners.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-hx9mri]
+
+jobs:
+  parproto:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - name: CPU
+        run: |
+          if [ "$RUNNER_OS" = macOS ]; then
+            sysctl -n machdep.cpu.brand_string hw.ncpu hw.perflevel0.physicalcpu hw.l2cachesize
+          else
+            lscpu | grep -E 'Model name|^CPU\(s\)|L2' | cut -c1-200
+          fi
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: false
+      - run: lake build parproto
+      - name: run
+        run: |
+          for r in 1 2; do .lake/build/bin/parproto 9 | tee -a "$GITHUB_STEP_SUMMARY"; done
+      - name: OpenBLAS gemm, 1 thread and all cores
+        run: |
+          if [ "$RUNNER_OS" = macOS ]; then
+            brew install -q openblas
+            openblas="$(brew --prefix openblas)/lib/libopenblas.dylib"
+            nc=$(sysctl -n hw.ncpu)
+          else
+            sudo apt-get update -q
+            sudo apt-get install -yq libopenblas0-pthread
+            openblas=$(find /usr/lib -name 'libopenblas.so.0' | head -n 1)
+            nc=$(nproc)
+          fi
+          cc -O2 -o cblas64 scripts/cblas_bench.c -ldl
+          for t in 1 $nc; do
+            echo "OpenBLAS threads=$t"
+            OPENBLAS_NUM_THREADS=$t ./cblas64 "$openblas" | grep -i '^gemm [0-9]*	'
+          done | tee -a "$GITHUB_STEP_SUMMARY"

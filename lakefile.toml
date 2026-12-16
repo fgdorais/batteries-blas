@@ -56,3 +56,8 @@ name = "bench"
 root = "BatteriesBLASBench"
 # As for `BatteriesBLAS`, since the benchmarked loops are mostly inlined here.
 moreLeancArgs = ["-falign-loops=64"]
+
+[[lean_exe]]
+name = "parproto"
+root = "ParProto"
+moreLeancArgs = ["-falign-loops=64"]
