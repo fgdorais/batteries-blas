@@ -51,7 +51,7 @@ def gemmParOwn {m n k : Nat} (p : Nat) (α : Float) (A : Mat m k) (B : Mat k n) 
       if t + 1 = p || j₀ + wt = n then
         tasks := tasks.push (j₀, wt, .pure (blockGemmOwnA α A B β C j₀ wt))
       else
-        tasks := tasks.push (j₀, wt, Task.spawn (prio := .dedicated) fun _ => blockGemm α A B β C j₀ wt)
+            tasks := tasks.push (j₀, wt, Task.spawn (prio := .dedicated) fun _ => blockGemm α A B β C j₀ wt)
   let mut d := C.data
   for (j₀, wt, task) in tasks do
     d := task.get.copySlice 0 d (C.off + C.ld * j₀) (m * wt)
@@ -181,17 +181,51 @@ def spin (q : Nat) : Float := Id.run do
     x := x * 1.0000001 + 1e-9
   return x
 
+/-- A busy loop with no constants to convert. -/
+def spinU (q : Nat) : Float := Id.run do
+  let mut x : UInt64 := q.toUInt64
+  for _ in [0:q] do
+    x := x * 6364136223846793005 + 1442695040888963407
+  return x.toFloat
+
+def concurrencyU (p : Nat) (prio : Task.Priority) (q : Nat) : Float :=
+  let ts := (List.range p).map fun i => Task.spawn (prio := prio) fun _ => spinU (q + i)
+  ts.foldl (fun s t => s + t.get) 0
+
+def concurrencyU' (p : Nat) (q : Nat) : Float :=
+  let ts := (List.range (p - 1)).map fun i => Task.spawn fun _ => spinU (q + i)
+  let mine := spinU (q + p)
+  ts.foldl (fun s t => s + t.get) mine
+
 def concurrency (p : Nat) (prio : Task.Priority) (q : Nat) : Float :=
   let ts := (List.range p).map fun i => Task.spawn (prio := prio) fun _ => spin (q + i)
   ts.foldl (fun s t => s + t.get) 0
 
+def spawnCostDed (q : Nat) : Float := Id.run do
+  let mut s := 0
+  for i in [0:q] do
+    s := s + (Task.spawn (prio := .dedicated) fun _ => i.toFloat + 1).get
+  return s
+
 def main (args : List String) : IO Unit := do
-  if args.contains "spin" then
-    let t ← time 1 2000000000 fun q => concurrency 4 .default q
-    IO.println s!"{t}"
+  let nums := args.filterMap String.toNat?
+  let rounds := nums[0]?.getD 5
+  IO.println s!"hardware concurrency {System.Platform.Internal.getHardwareConcurrency ()}"
+  if args.contains "cold" then
+    -- One task at a time first: the pool gets one worker.
+    let ts ← time 5 1000 fun q => spawnCost q
+    IO.println s!"spawn+get of a trivial task, default priority: {ts} µs"
+    for p in [4, 4, 4] do
+      let u ← time 1 100000000 fun q => concurrencyU p .default q
+      let u2 ← time 1 100000000 fun q => concurrencyU p .dedicated q
+      IO.println s!"then {p} spinning tasks: default {u} ms, dedicated {u2} ms (1 task: ~{(← time 1 100000000 fun q => concurrencyU 1 .default q)} ms)"
     return
+  -- A burst first: the pool grows to the number of cores.
+  let w ← time 1 100000000 fun q => concurrencyU 8 .default q
+  IO.println s!"warm-up burst of 8 spinning tasks: {w} ms"
   let ts ← time 5 1000 fun q => spawnCost q
-  IO.println s!"spawn+get of a trivial task: {ts * 1000 / 1000} µs"
+  let td ← time 5 1000 fun q => spawnCostDed q
+  IO.println s!"spawn+get of a trivial task: default {ts} µs, dedicated {td} µs"
   IO.println "| m | 1 thread | 2 col tasks | 3 | 4 | 8 | 4 dedicated | serial 4 chunks | serial 8 chunks | 4 row tasks | copy C / gemm |"
   IO.println "|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|"
   for m in [64, 128, 256, 512, 1024, 2048] do

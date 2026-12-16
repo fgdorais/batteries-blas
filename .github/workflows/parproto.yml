@@ -28,6 +28,7 @@ jobs:
       - run: lake build parproto
       - name: run
         run: |
+          .lake/build/bin/parproto cold | tee -a "$GITHUB_STEP_SUMMARY"
           for r in 1 2; do .lake/build/bin/parproto 9 | tee -a "$GITHUB_STEP_SUMMARY"; done
       - name: OpenBLAS gemm, 1 thread and all cores
         run: |
