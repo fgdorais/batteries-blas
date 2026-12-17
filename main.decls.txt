@@ -25,29 +25,19 @@ BLAS.ComplexFloat32.Mat.InPTri
 BLAS.ComplexFloat32.Mat.InTBand
 BLAS.ComplexFloat32.Mat.InTri
 BLAS.ComplexFloat32.Mat.addCol	12161720971751131253
-BLAS.ComplexFloat32.Mat.addCol.congr_simp	14198530398157760224
 BLAS.ComplexFloat32.Mat.addColAt	13019839445185276162
-BLAS.ComplexFloat32.Mat.addColAt.congr_simp	12310444970784832962
 BLAS.ComplexFloat32.Mat.addVecAt	10853238894219281852
-BLAS.ComplexFloat32.Mat.addVecAt.congr_simp	11051077651653375706
 BLAS.ComplexFloat32.Mat.axpyCol	10327101885431819668
-BLAS.ComplexFloat32.Mat.axpyCol.congr_simp	18177926422857855882
 BLAS.ComplexFloat32.Mat.axpyColSlice	1056387715964769384
-BLAS.ComplexFloat32.Mat.axpyColSlice.congr_simp	5101407060977569676
 BLAS.ComplexFloat32.Mat.axpyRAt	6635795198390440144
-BLAS.ComplexFloat32.Mat.axpyRAt.congr_simp	4605903289458370294
 BLAS.ComplexFloat32.Mat.axpyRColSlice	1056387715964769384
-BLAS.ComplexFloat32.Mat.axpyRColSlice.congr_simp	12115368647932365272
 BLAS.ComplexFloat32.Mat.betaCol	740110118524899937
-BLAS.ComplexFloat32.Mat.betaCol.congr_simp	14636546904457092805
 BLAS.ComplexFloat32.Mat.bget0
 BLAS.ComplexFloat32.Mat.bget0_eq	7604487131483408162
 BLAS.ComplexFloat32.Mat.bound	1740240090485882973
 BLAS.ComplexFloat32.Mat.casesOn
 BLAS.ComplexFloat32.Mat.col
-BLAS.ComplexFloat32.Mat.col.congr_simp	3804999854138596592
 BLAS.ComplexFloat32.Mat.colSum
-BLAS.ComplexFloat32.Mat.colSum.congr_simp	131140689103445305
 BLAS.ComplexFloat32.Mat.colSum_eq	17444916073907235769
 BLAS.ComplexFloat32.Mat.col_le	4528370761050571863
 BLAS.ComplexFloat32.Mat.ctorIdx
@@ -66,14 +56,10 @@ BLAS.ComplexFloat32.Mat.gbLo_add_gbLen	679717896378394918
 BLAS.ComplexFloat32.Mat.gbmv
 BLAS.ComplexFloat32.Mat.gbmvC
 BLAS.ComplexFloat32.Mat.gbmvCol	13343514226818767784
-BLAS.ComplexFloat32.Mat.gbmvCol.congr_simp	9045298529733161426
 BLAS.ComplexFloat32.Mat.gbmvStep
-BLAS.ComplexFloat32.Mat.gbmvStep.congr_simp	130326458004087080
 BLAS.ComplexFloat32.Mat.gbmvT
 BLAS.ComplexFloat32.Mat.gbmvTAt	13583511645341700484
-BLAS.ComplexFloat32.Mat.gbmvTAt.congr_simp	9167190762334076392
 BLAS.ComplexFloat32.Mat.gbmvTDot	15131525802383100620
-BLAS.ComplexFloat32.Mat.gbmvTDot.congr_simp	2500828945693328018
 BLAS.ComplexFloat32.Mat.gbmvTDot_eq	11579799259131407987
 BLAS.ComplexFloat32.Mat.gbmvTWith
 BLAS.ComplexFloat32.Mat.gemm
@@ -83,29 +69,24 @@ BLAS.ComplexFloat32.Mat.gemmCT
 BLAS.ComplexFloat32.Mat.gemmN
 BLAS.ComplexFloat32.Mat.gemmNC
 BLAS.ComplexFloat32.Mat.gemmNCol	14262270503597093762
-BLAS.ComplexFloat32.Mat.gemmNCol.congr_simp	12999542850965860226
 BLAS.ComplexFloat32.Mat.gemmNT
 BLAS.ComplexFloat32.Mat.gemmT
 BLAS.ComplexFloat32.Mat.gemmTAt
 BLAS.ComplexFloat32.Mat.gemmTC
 BLAS.ComplexFloat32.Mat.gemmTCol	7740830919582368324
-BLAS.ComplexFloat32.Mat.gemmTCol.congr_simp	17469415965929517626
 BLAS.ComplexFloat32.Mat.gemmTN
 BLAS.ComplexFloat32.Mat.gemmTSum
-BLAS.ComplexFloat32.Mat.gemmTSum.congr_simp	13232296687945960530
 BLAS.ComplexFloat32.Mat.gemmTT
 BLAS.ComplexFloat32.Mat.gemv
 BLAS.ComplexFloat32.Mat.gemvC
 BLAS.ComplexFloat32.Mat.gemvCols	2677029214192003470
 BLAS.ComplexFloat32.Mat.gemvT
 BLAS.ComplexFloat32.Mat.gemvTAt
-BLAS.ComplexFloat32.Mat.gemvTAt.congr_simp	17423159082078565591
 BLAS.ComplexFloat32.Mat.gemvTAt0
 BLAS.ComplexFloat32.Mat.gemvTData	14868377118257093835
 BLAS.ComplexFloat32.Mat.gemvTData_eq	11829070189665908477
 BLAS.ComplexFloat32.Mat.gemvTWith
 BLAS.ComplexFloat32.Mat.gerCol	10327101885431819668
-BLAS.ComplexFloat32.Mat.gerCol.congr_simp	1543091865018917439
 BLAS.ComplexFloat32.Mat.gerWith	16688794299969270746
 BLAS.ComplexFloat32.Mat.gerc
 BLAS.ComplexFloat32.Mat.geru
@@ -122,9 +103,9 @@ BLAS.ComplexFloat32.Mat.getElem_betaCol	16147091870174745065
 BLAS.ComplexFloat32.Mat.getElem_col	488729347369462057
 BLAS.ComplexFloat32.Mat.getElem_congr	82765179190686537
 BLAS.ComplexFloat32.Mat.getElem_def	6119416948380514152
-BLAS.ComplexFloat32.Mat.getElem_fold_col	16420930714951821609
-BLAS.ComplexFloat32.Mat.getElem_fold_of_inv	17710053106616170518
-BLAS.ComplexFloat32.Mat.getElem_fold_of_pointwise	16129988570736643353
+BLAS.ComplexFloat32.Mat.getElem_fold_col	4677639587659836712
+BLAS.ComplexFloat32.Mat.getElem_fold_of_inv	9007990576840436447
+BLAS.ComplexFloat32.Mat.getElem_fold_of_pointwise	4527454289168034983
 BLAS.ComplexFloat32.Mat.getElem_gbmv	1812734458392101184
 BLAS.ComplexFloat32.Mat.getElem_gbmvTWith	90738613279794136
 BLAS.ComplexFloat32.Mat.getElem_gemm	596975690138836219
@@ -238,81 +219,56 @@ BLAS.ComplexFloat32.Mat.getElem_zeroCol	11989560838895780361
 BLAS.ComplexFloat32.Mat.getElem_zipCol	5163819410728632128
 BLAS.ComplexFloat32.Mat.hbmv
 BLAS.ComplexFloat32.Mat.hbmvCol	14892031344188557882
-BLAS.ComplexFloat32.Mat.hbmvCol.congr_simp	9537878699580053184
 BLAS.ComplexFloat32.Mat.hbmvDot	16159734524241851046
-BLAS.ComplexFloat32.Mat.hbmvDot.congr_simp	6588307628738492151
 BLAS.ComplexFloat32.Mat.hbmvDot_eq	11729385949758009298
 BLAS.ComplexFloat32.Mat.hbmvStep
-BLAS.ComplexFloat32.Mat.hbmvStep.congr_simp	3061250181315824541
 BLAS.ComplexFloat32.Mat.hemm
 BLAS.ComplexFloat32.Mat.hemmAt
 BLAS.ComplexFloat32.Mat.hemmCol	14362287745082322600
-BLAS.ComplexFloat32.Mat.hemmCol.congr_simp	13165478410981333573
 BLAS.ComplexFloat32.Mat.hemmDot
-BLAS.ComplexFloat32.Mat.hemmDot.congr_simp	12430441387177054663
 BLAS.ComplexFloat32.Mat.hemmRight
 BLAS.ComplexFloat32.Mat.hemmRightCol	5590052837163000539
-BLAS.ComplexFloat32.Mat.hemmRightCol.congr_simp	5361289252982218746
 BLAS.ComplexFloat32.Mat.hemmRightInit
 BLAS.ComplexFloat32.Mat.hemmRow
 BLAS.ComplexFloat32.Mat.hemmRow_lt	7706775743601472535
 BLAS.ComplexFloat32.Mat.hemmStep	8016868428586935437
 BLAS.ComplexFloat32.Mat.hemmStepAt
-BLAS.ComplexFloat32.Mat.hemmStepAt.congr_simp	2982356261586102761
 BLAS.ComplexFloat32.Mat.hemv
 BLAS.ComplexFloat32.Mat.hemvCol	1518120510552355108
-BLAS.ComplexFloat32.Mat.hemvCol.congr_simp	11570704925805846266
 BLAS.ComplexFloat32.Mat.hemvDot
-BLAS.ComplexFloat32.Mat.hemvDot.congr_simp	4983736899171190178
 BLAS.ComplexFloat32.Mat.hemvStep
-BLAS.ComplexFloat32.Mat.hemvStep.congr_simp	10376472007007355290
 BLAS.ComplexFloat32.Mat.her
 BLAS.ComplexFloat32.Mat.her2
 BLAS.ComplexFloat32.Mat.her2At
-BLAS.ComplexFloat32.Mat.her2At.congr_simp	9600193933214055372
 BLAS.ComplexFloat32.Mat.her2Col	4888011477071149925
-BLAS.ComplexFloat32.Mat.her2Col.congr_simp	14334307722330029855
 BLAS.ComplexFloat32.Mat.her2k
 BLAS.ComplexFloat32.Mat.her2kC
 BLAS.ComplexFloat32.Mat.her2kCAt
 BLAS.ComplexFloat32.Mat.her2kCDiag
 BLAS.ComplexFloat32.Mat.her2kCol	11747655449761927650
-BLAS.ComplexFloat32.Mat.her2kCol.congr_simp	6358173462867761612
 BLAS.ComplexFloat32.Mat.her2kStep	10493118486369084435
 BLAS.ComplexFloat32.Mat.her2kStepAt
-BLAS.ComplexFloat32.Mat.her2kStepAt.congr_simp	3250329425599097224
 BLAS.ComplexFloat32.Mat.herAt
-BLAS.ComplexFloat32.Mat.herAt.congr_simp	6888261582342508167
 BLAS.ComplexFloat32.Mat.herCol	17612510635251030572
-BLAS.ComplexFloat32.Mat.herCol.congr_simp	7751640961243033128
 BLAS.ComplexFloat32.Mat.herk
 BLAS.ComplexFloat32.Mat.herkC
 BLAS.ComplexFloat32.Mat.herkCAt
 BLAS.ComplexFloat32.Mat.herkCDiag
 BLAS.ComplexFloat32.Mat.herkCol	17940860734950344483
-BLAS.ComplexFloat32.Mat.herkCol.congr_simp	15289513380555046585
 BLAS.ComplexFloat32.Mat.herkInitAt
 BLAS.ComplexFloat32.Mat.herkInitCol	6608741179923215827
-BLAS.ComplexFloat32.Mat.herkInitCol.congr_simp	12711314727068551893
 BLAS.ComplexFloat32.Mat.herkStep	16192193178617389529
 BLAS.ComplexFloat32.Mat.herkStepAt
-BLAS.ComplexFloat32.Mat.herkStepAt.congr_simp	2661332475167860018
 BLAS.ComplexFloat32.Mat.hermAt
-BLAS.ComplexFloat32.Mat.hermAt.congr_simp	1854148511186935116
 BLAS.ComplexFloat32.Mat.hpmv
 BLAS.ComplexFloat32.Mat.hpmvCol	2769242951004782944
-BLAS.ComplexFloat32.Mat.hpmvCol.congr_simp	10250176526098229721
 BLAS.ComplexFloat32.Mat.hpmvDot	14806634832673715338
-BLAS.ComplexFloat32.Mat.hpmvDot.congr_simp	16060539074304544648
 BLAS.ComplexFloat32.Mat.hpmvDot_eq	196557731902237704
 BLAS.ComplexFloat32.Mat.hpmvStep
-BLAS.ComplexFloat32.Mat.hpmvStep.congr_simp	11836166971601497837
 BLAS.ComplexFloat32.Mat.hpr
 BLAS.ComplexFloat32.Mat.hpr2
 BLAS.ComplexFloat32.Mat.hpr2Col	13774106078727663805
-BLAS.ComplexFloat32.Mat.hpr2Col.congr_simp	784804642892757022
 BLAS.ComplexFloat32.Mat.hprCol	4002554047606527897
-BLAS.ComplexFloat32.Mat.hprCol.congr_simp	5611659219942002656
 BLAS.ComplexFloat32.Mat.inPTri_of_inTri	7748004561628415860
 BLAS.ComplexFloat32.Mat.inPTri_self	1449232623842474956
 BLAS.ComplexFloat32.Mat.inc_col	8549689769180751783
@@ -326,15 +282,12 @@ BLAS.ComplexFloat32.Mat.ld
 BLAS.ComplexFloat32.Mat.ld_gerCol	12993316161495668741
 BLAS.ComplexFloat32.Mat.le_ld	9464091310593703171
 BLAS.ComplexFloat32.Mat.mapColIdx	1836975632945083195
-BLAS.ComplexFloat32.Mat.mapColIdx.congr_simp	15265065257090677338
 BLAS.ComplexFloat32.Mat.mapColSlice	8396185429489769689
-BLAS.ComplexFloat32.Mat.mapColSlice.congr_simp	6750623437053012303
 BLAS.ComplexFloat32.Mat.mem_gb	10266495082817540062
 BLAS.ComplexFloat32.Mat.mem_tb	5840284454373932406
 BLAS.ComplexFloat32.Mat.mem_tp	4342033407985293775
 BLAS.ComplexFloat32.Mat.mem_tri	829086146641165714
 BLAS.ComplexFloat32.Mat.mk
-BLAS.ComplexFloat32.Mat.mk.congr_simp	8162014138239701075
 BLAS.ComplexFloat32.Mat.mk.inj	10895328587004859320
 BLAS.ComplexFloat32.Mat.mk.injEq	12006994284766927121
 BLAS.ComplexFloat32.Mat.mk.noConfusion
@@ -346,7 +299,6 @@ BLAS.ComplexFloat32.Mat.not_inTri_self	15859729525694173756
 BLAS.ComplexFloat32.Mat.ofFn	9056780555066182882
 BLAS.ComplexFloat32.Mat.ofLd?	12084628647035084420
 BLAS.ComplexFloat32.Mat.ofVec
-BLAS.ComplexFloat32.Mat.ofVec.congr_simp	17651843091689623738
 BLAS.ComplexFloat32.Mat.off
 BLAS.ComplexFloat32.Mat.off_col	17297612128028305000
 BLAS.ComplexFloat32.Mat.off_gerCol	3207123746450341748
@@ -357,64 +309,40 @@ BLAS.ComplexFloat32.Mat.pget0_eq	10327652141925913748
 BLAS.ComplexFloat32.Mat.rec
 BLAS.ComplexFloat32.Mat.recOn
 BLAS.ComplexFloat32.Mat.row
-BLAS.ComplexFloat32.Mat.row.congr_simp	13990635141698068197
 BLAS.ComplexFloat32.Mat.rowScaled
-BLAS.ComplexFloat32.Mat.rowScaled.congr_simp	13470653468981239500
 BLAS.ComplexFloat32.Mat.rowVec
-BLAS.ComplexFloat32.Mat.rowVec.congr_simp	18418735607595817216
 BLAS.ComplexFloat32.Mat.setAt	15041965815022592830
-BLAS.ComplexFloat32.Mat.setAt.congr_simp	11650420666185374253
 BLAS.ComplexFloat32.Mat.setColMap	5577243861772174338
-BLAS.ComplexFloat32.Mat.setColMap.congr_simp	16952325115335441534
 BLAS.ComplexFloat32.Mat.setDiag	16665054713847844928
-BLAS.ComplexFloat32.Mat.setDiag.congr_simp	14445206425759458864
 BLAS.ComplexFloat32.Mat.setReAt	17207865458438885630
-BLAS.ComplexFloat32.Mat.setReAt.congr_simp	5669183309294102647
 BLAS.ComplexFloat32.Mat.setTriCol	6608223228939361309
-BLAS.ComplexFloat32.Mat.setTriCol.congr_simp	330644239938126541
 BLAS.ComplexFloat32.Mat.subCol	12161720971751131253
-BLAS.ComplexFloat32.Mat.subCol.congr_simp	248940113193576988
 BLAS.ComplexFloat32.Mat.subColAt	13019839445185276162
-BLAS.ComplexFloat32.Mat.subColAt.congr_simp	866653658187568448
 BLAS.ComplexFloat32.Mat.subColL	15417770740378211283
-BLAS.ComplexFloat32.Mat.subColL.congr_simp	17041301011214379704
 BLAS.ComplexFloat32.Mat.subColOf	13186832092595163047
-BLAS.ComplexFloat32.Mat.subColOf.congr_simp	15388041818594594882
 BLAS.ComplexFloat32.Mat.subColVec	10327101885431819668
-BLAS.ComplexFloat32.Mat.subColVec.congr_simp	4417490125657089565
 BLAS.ComplexFloat32.Mat.subVecAt	10853238894219281852
-BLAS.ComplexFloat32.Mat.subVecAt.congr_simp	6162412853040518150
 BLAS.ComplexFloat32.Mat.symAt
-BLAS.ComplexFloat32.Mat.symAt.congr_simp	10518710456420882794
 BLAS.ComplexFloat32.Mat.symm
 BLAS.ComplexFloat32.Mat.symmCol	14362287745082322600
-BLAS.ComplexFloat32.Mat.symmCol.congr_simp	1704199154596024884
 BLAS.ComplexFloat32.Mat.symmDot
-BLAS.ComplexFloat32.Mat.symmDot.congr_simp	15233006650862875161
 BLAS.ComplexFloat32.Mat.symmRight
 BLAS.ComplexFloat32.Mat.symmRightCol	5590052837163000539
-BLAS.ComplexFloat32.Mat.symmRightCol.congr_simp	1359916449303344927
 BLAS.ComplexFloat32.Mat.symmRightInit
 BLAS.ComplexFloat32.Mat.symmStep	8016868428586935437
 BLAS.ComplexFloat32.Mat.symmStepAt
-BLAS.ComplexFloat32.Mat.symmStepAt.congr_simp	11244834460874448492
 BLAS.ComplexFloat32.Mat.syr2k
 BLAS.ComplexFloat32.Mat.syr2kCol	12406590424349383162
-BLAS.ComplexFloat32.Mat.syr2kCol.congr_simp	3962259627049903590
 BLAS.ComplexFloat32.Mat.syr2kStep	10493118486369084435
 BLAS.ComplexFloat32.Mat.syr2kStepAt
-BLAS.ComplexFloat32.Mat.syr2kStepAt.congr_simp	6718324252732198428
 BLAS.ComplexFloat32.Mat.syr2kT
 BLAS.ComplexFloat32.Mat.syr2kTAt
 BLAS.ComplexFloat32.Mat.syrk
 BLAS.ComplexFloat32.Mat.syrkCol	12178060195623709236
-BLAS.ComplexFloat32.Mat.syrkCol.congr_simp	14521825794572937415
 BLAS.ComplexFloat32.Mat.syrkInitAt
 BLAS.ComplexFloat32.Mat.syrkInitCol	13063247747525220722
-BLAS.ComplexFloat32.Mat.syrkInitCol.congr_simp	8845164436659430128
 BLAS.ComplexFloat32.Mat.syrkStep	6127853053253523382
 BLAS.ComplexFloat32.Mat.syrkStepAt
-BLAS.ComplexFloat32.Mat.syrkStepAt.congr_simp	18158698124352113049
 BLAS.ComplexFloat32.Mat.syrkT
 BLAS.ComplexFloat32.Mat.syrkTAt
 BLAS.ComplexFloat32.Mat.tbAr
@@ -487,22 +415,17 @@ BLAS.ComplexFloat32.Mat.triLo_add_triLen	18363448888326020079
 BLAS.ComplexFloat32.Mat.trmm
 BLAS.ComplexFloat32.Mat.trmmC
 BLAS.ComplexFloat32.Mat.trmmCol	12854186932562784988
-BLAS.ComplexFloat32.Mat.trmmCol.congr_simp	7303184234768752825
 BLAS.ComplexFloat32.Mat.trmmRight
 BLAS.ComplexFloat32.Mat.trmmRightC
 BLAS.ComplexFloat32.Mat.trmmRightCol	4794690203753583436
-BLAS.ComplexFloat32.Mat.trmmRightCol.congr_simp	10689836797719329090
 BLAS.ComplexFloat32.Mat.trmmRightT
 BLAS.ComplexFloat32.Mat.trmmRightTCol	15332186726336789784
-BLAS.ComplexFloat32.Mat.trmmRightTCol.congr_simp	6781391501984731604
 BLAS.ComplexFloat32.Mat.trmmRightTInit
 BLAS.ComplexFloat32.Mat.trmmRightTWith
 BLAS.ComplexFloat32.Mat.trmmStep	4426224438365448432
 BLAS.ComplexFloat32.Mat.trmmStepAt
-BLAS.ComplexFloat32.Mat.trmmStepAt.congr_simp	4355056838058594757
 BLAS.ComplexFloat32.Mat.trmmT
 BLAS.ComplexFloat32.Mat.trmmTDot
-BLAS.ComplexFloat32.Mat.trmmTDot.congr_simp	11089276777539613790
 BLAS.ComplexFloat32.Mat.trmmTWith
 BLAS.ComplexFloat32.Mat.trmv
 BLAS.ComplexFloat32.Mat.trmvC
@@ -517,23 +440,18 @@ BLAS.ComplexFloat32.Mat.trsmC
 BLAS.ComplexFloat32.Mat.trsmRight
 BLAS.ComplexFloat32.Mat.trsmRightC
 BLAS.ComplexFloat32.Mat.trsmRightLowerCol	3831416403533588031
-BLAS.ComplexFloat32.Mat.trsmRightLowerCol.congr_simp	2787624140182532761
 BLAS.ComplexFloat32.Mat.trsmRightT
 BLAS.ComplexFloat32.Mat.trsmRightTStep	3711259218525813123
-BLAS.ComplexFloat32.Mat.trsmRightTStep.congr_simp	8115603154583751236
 BLAS.ComplexFloat32.Mat.trsmRightTWith
 BLAS.ComplexFloat32.Mat.trsmRightUpperCol	3831416403533588031
-BLAS.ComplexFloat32.Mat.trsmRightUpperCol.congr_simp	16414181432086145905
 BLAS.ComplexFloat32.Mat.trsmT
 BLAS.ComplexFloat32.Mat.trsmTWith
 BLAS.ComplexFloat32.Mat.trsv
 BLAS.ComplexFloat32.Mat.trsvC
 BLAS.ComplexFloat32.Mat.trsvLLowerCol
-BLAS.ComplexFloat32.Mat.trsvLLowerCol.congr_simp	11484715694716448667
 BLAS.ComplexFloat32.Mat.trsvLLowerM
 BLAS.ComplexFloat32.Mat.trsvLLowerM.eq_def	1293848427796123902
 BLAS.ComplexFloat32.Mat.trsvLUpperCol
-BLAS.ComplexFloat32.Mat.trsvLUpperCol.congr_simp	5657158373894527015
 BLAS.ComplexFloat32.Mat.trsvLUpperM
 BLAS.ComplexFloat32.Mat.trsvLUpperM.eq_def	16734926702404937404
 BLAS.ComplexFloat32.Mat.trsvLWith
@@ -544,14 +462,12 @@ BLAS.ComplexFloat32.Mat.trsvT
 BLAS.ComplexFloat32.Mat.trsvTAscWith
 BLAS.ComplexFloat32.Mat.trsvTLowerAsc
 BLAS.ComplexFloat32.Mat.trsvTLowerAscCol
-BLAS.ComplexFloat32.Mat.trsvTLowerAscCol.congr_simp	7751245467271202018
 BLAS.ComplexFloat32.Mat.trsvTLowerAscM
 BLAS.ComplexFloat32.Mat.trsvTLowerAscM.eq_def	13021281770534737926
 BLAS.ComplexFloat32.Mat.trsvTLowerCol
 BLAS.ComplexFloat32.Mat.trsvTLowerM
 BLAS.ComplexFloat32.Mat.trsvTLowerM.eq_def	6944619788052741368
 BLAS.ComplexFloat32.Mat.trsvTUpperCol
-BLAS.ComplexFloat32.Mat.trsvTUpperCol.congr_simp	4134842300255697122
 BLAS.ComplexFloat32.Mat.trsvTUpperM
 BLAS.ComplexFloat32.Mat.trsvTUpperM.eq_def	7452177991799774770
 BLAS.ComplexFloat32.Mat.trsvTWith
@@ -559,11 +475,8 @@ BLAS.ComplexFloat32.Mat.trsvUpperCol
 BLAS.ComplexFloat32.Mat.trsvUpperM
 BLAS.ComplexFloat32.Mat.trsvUpperM.eq_def	3602228640635210882
 BLAS.ComplexFloat32.Mat.withColSlice	9877441651772482544
-BLAS.ComplexFloat32.Mat.withColSlice.congr_simp	2910146338080256793
 BLAS.ComplexFloat32.Mat.zeroCol	3069949043784447720
-BLAS.ComplexFloat32.Mat.zeroCol.congr_simp	6850500637972941746
 BLAS.ComplexFloat32.Mat.zipCol	3138154516794439661
-BLAS.ComplexFloat32.Mat.zipCol.congr_simp	8657937758764970195
 BLAS.ComplexFloat32.Rotg
 BLAS.ComplexFloat32.Rotg.absSq
 BLAS.ComplexFloat32.Rotg.c
@@ -584,10 +497,8 @@ BLAS.ComplexFloat32.Rotg.s
 BLAS.ComplexFloat32.Vec
 BLAS.ComplexFloat32.Vec.acc	4977763328232346390
 BLAS.ComplexFloat32.Vec.accLoop	11097375362213299733
-BLAS.ComplexFloat32.Vec.accLoop.congr_simp	17165027719053268141
 BLAS.ComplexFloat32.Vec.accRev	4977763328232346390
 BLAS.ComplexFloat32.Vec.accRevLoop	16982191186986161151
-BLAS.ComplexFloat32.Vec.accRevLoop.congr_simp	3962740374084925165
 BLAS.ComplexFloat32.Vec.accRev_eq	3588801122055341190
 BLAS.ComplexFloat32.Vec.accWith	4097848909535446872
 BLAS.ComplexFloat32.Vec.accWith_eq	14000102648807839636
@@ -614,9 +525,7 @@ BLAS.ComplexFloat32.Vec.data
 BLAS.ComplexFloat32.Vec.data_ofArray	9386523218832406547
 BLAS.ComplexFloat32.Vec.data_slice	10251276793735327769
 BLAS.ComplexFloat32.Vec.dotFast	7144216290856014391
-BLAS.ComplexFloat32.Vec.dotFast.congr_simp	5564746714970992294
 BLAS.ComplexFloat32.Vec.dotLoop	13524045381250478757
-BLAS.ComplexFloat32.Vec.dotLoop.congr_simp	3595078684454109007
 BLAS.ComplexFloat32.Vec.dotWith	13826805948443585565
 BLAS.ComplexFloat32.Vec.dotWith_eq	18337024247770008565
 BLAS.ComplexFloat32.Vec.dotc	1615881342493292598
@@ -633,8 +542,8 @@ BLAS.ComplexFloat32.Vec.getElem_copy	2273832886631010787
 BLAS.ComplexFloat32.Vec.getElem_data_modifyAt2_of_ne	6479530584749748928
 BLAS.ComplexFloat32.Vec.getElem_def	3107835975931642928
 BLAS.ComplexFloat32.Vec.getElem_eq_of_eq	12092843676640512335
-BLAS.ComplexFloat32.Vec.getElem_fold_of_inv	5571455133345602404
-BLAS.ComplexFloat32.Vec.getElem_fold_of_pointwise	4949589870428707924
+BLAS.ComplexFloat32.Vec.getElem_fold_of_inv	10429695049056665998
+BLAS.ComplexFloat32.Vec.getElem_fold_of_pointwise	4691542243893420563
 BLAS.ComplexFloat32.Vec.getElem_ofArray	196036567076727657
 BLAS.ComplexFloat32.Vec.getElem_ofFn	2534279713289065929
 BLAS.ComplexFloat32.Vec.getElem_of_data_eq_modifyAt2	14329610260082998582
@@ -651,12 +560,10 @@ BLAS.ComplexFloat32.Vec.iamax
 BLAS.ComplexFloat32.Vec.iamax!	2585299276684171425
 BLAS.ComplexFloat32.Vec.iamax!_eq	9817668209718419594
 BLAS.ComplexFloat32.Vec.iamax!_lt	17408231849766658842
-BLAS.ComplexFloat32.Vec.iamax.congr_simp	2932560849414429160
 BLAS.ComplexFloat32.Vec.iamax?
 BLAS.ComplexFloat32.Vec.iamax?_eq_none_iff	11286680068148819752
 BLAS.ComplexFloat32.Vec.iamax?_eq_some	10206582059570292140
 BLAS.ComplexFloat32.Vec.iamaxLoop	10008452090246190868
-BLAS.ComplexFloat32.Vec.iamaxLoop.congr_simp	9828702292676530795
 BLAS.ComplexFloat32.Vec.iamaxNaNLoop	10598625679718467807
 BLAS.ComplexFloat32.Vec.iamaxNaNLoop.congr_simp	3463157737952696370
 BLAS.ComplexFloat32.Vec.iamaxStep
@@ -681,7 +588,6 @@ BLAS.ComplexFloat32.Vec.length_toList	15047892893198016807
 BLAS.ComplexFloat32.Vec.loop_im	8724923313812158121
 BLAS.ComplexFloat32.Vec.loop_re	14939398128753883018
 BLAS.ComplexFloat32.Vec.mk
-BLAS.ComplexFloat32.Vec.mk.congr_simp	3041308864627238253
 BLAS.ComplexFloat32.Vec.mk.inj	8720257381011820438
 BLAS.ComplexFloat32.Vec.mk.injEq	14017107030194334960
 BLAS.ComplexFloat32.Vec.mk.noConfusion
@@ -690,12 +596,9 @@ BLAS.ComplexFloat32.Vec.noConfusion
 BLAS.ComplexFloat32.Vec.noConfusionType
 BLAS.ComplexFloat32.Vec.nrm2	13864323164003652963
 BLAS.ComplexFloat32.Vec.nrm2Loop	18197394456276568771
-BLAS.ComplexFloat32.Vec.nrm2Loop.congr_simp	7151592755447074288
 BLAS.ComplexFloat32.Vec.nrm2Step
-BLAS.ComplexFloat32.Vec.nrm2Step.congr_simp	13130565238268462519
 BLAS.ComplexFloat32.Vec.nrm2_eq	15032866442805936888
 BLAS.ComplexFloat32.Vec.ofArray
-BLAS.ComplexFloat32.Vec.ofArray.congr_simp	6087122641379064823
 BLAS.ComplexFloat32.Vec.ofFn	466617547825431921
 BLAS.ComplexFloat32.Vec.ofList	5524559003598427668
 BLAS.ComplexFloat32.Vec.ofStride?	7268960721508566381
@@ -721,10 +624,8 @@ BLAS.ComplexFloat32.Vec.rot
 BLAS.ComplexFloat32.Vec.rscal
 BLAS.ComplexFloat32.Vec.scal
 BLAS.ComplexFloat32.Vec.set	17398130190096717292
-BLAS.ComplexFloat32.Vec.set.congr_simp	11544534928802054359
 BLAS.ComplexFloat32.Vec.size_zipWithData	4347614434551825069
 BLAS.ComplexFloat32.Vec.slice
-BLAS.ComplexFloat32.Vec.slice.congr_simp	10247942292065213158
 BLAS.ComplexFloat32.Vec.swap	9352120566896489670
 BLAS.ComplexFloat32.Vec.swap_fst	11861006429113075484
 BLAS.ComplexFloat32.Vec.swap_snd	7123175877077676814
@@ -740,7 +641,6 @@ BLAS.ComplexFloat32.Vec.uget.congr_simp	3393460415679125835
 BLAS.ComplexFloat32.Vec.uget_eq_getElem	13205153883654276636
 BLAS.ComplexFloat32.Vec.val_iamax	14177747298389304622
 BLAS.ComplexFloat32.Vec.withSlice	3337233374861934448
-BLAS.ComplexFloat32.Vec.withSlice.congr_simp	12092250063432284735
 BLAS.ComplexFloat32.Vec.zipWithData	12878461289596814339
 BLAS.ComplexFloat32.Vec.zipWithData_eq	12315509380482249905
 BLAS.ComplexFloat32.abs1
@@ -776,29 +676,19 @@ BLAS.ComplexFloat64.Mat.InPTri
 BLAS.ComplexFloat64.Mat.InTBand
 BLAS.ComplexFloat64.Mat.InTri
 BLAS.ComplexFloat64.Mat.addCol	8758516888881755533
-BLAS.ComplexFloat64.Mat.addCol.congr_simp	7481294644953620597
 BLAS.ComplexFloat64.Mat.addColAt	14034967121895588701
-BLAS.ComplexFloat64.Mat.addColAt.congr_simp	9726159332810967830
 BLAS.ComplexFloat64.Mat.addVecAt	2031785732557163494
-BLAS.ComplexFloat64.Mat.addVecAt.congr_simp	9195988915859540625
 BLAS.ComplexFloat64.Mat.axpyCol	16489742874316496742
-BLAS.ComplexFloat64.Mat.axpyCol.congr_simp	2422780236906155392
 BLAS.ComplexFloat64.Mat.axpyColSlice	8530971468954680500
-BLAS.ComplexFloat64.Mat.axpyColSlice.congr_simp	10063711033071097338
 BLAS.ComplexFloat64.Mat.axpyRAt	7768680929097919213
-BLAS.ComplexFloat64.Mat.axpyRAt.congr_simp	3004626303964370343
 BLAS.ComplexFloat64.Mat.axpyRColSlice	8530971468954680500
-BLAS.ComplexFloat64.Mat.axpyRColSlice.congr_simp	18031493215731241688
 BLAS.ComplexFloat64.Mat.betaCol	347270706682220975
-BLAS.ComplexFloat64.Mat.betaCol.congr_simp	10355305146079274503
 BLAS.ComplexFloat64.Mat.bget0
 BLAS.ComplexFloat64.Mat.bget0_eq	10787824494539413486
 BLAS.ComplexFloat64.Mat.bound	13963434491414840019
 BLAS.ComplexFloat64.Mat.casesOn
 BLAS.ComplexFloat64.Mat.col
-BLAS.ComplexFloat64.Mat.col.congr_simp	1885606600488219445
 BLAS.ComplexFloat64.Mat.colSum
-BLAS.ComplexFloat64.Mat.colSum.congr_simp	16138850060428506266
 BLAS.ComplexFloat64.Mat.colSum_eq	16991190867083328466
 BLAS.ComplexFloat64.Mat.col_le	10009132660005593586
 BLAS.ComplexFloat64.Mat.ctorIdx
@@ -817,14 +707,10 @@ BLAS.ComplexFloat64.Mat.gbLo_add_gbLen	6738657583080641350
 BLAS.ComplexFloat64.Mat.gbmv
 BLAS.ComplexFloat64.Mat.gbmvC
 BLAS.ComplexFloat64.Mat.gbmvCol	14059301863141497097
-BLAS.ComplexFloat64.Mat.gbmvCol.congr_simp	5577025618533985066
 BLAS.ComplexFloat64.Mat.gbmvStep
-BLAS.ComplexFloat64.Mat.gbmvStep.congr_simp	2309523470302334342
 BLAS.ComplexFloat64.Mat.gbmvT
 BLAS.ComplexFloat64.Mat.gbmvTAt	153349839672270550
-BLAS.ComplexFloat64.Mat.gbmvTAt.congr_simp	3940354019012243218
 BLAS.ComplexFloat64.Mat.gbmvTDot	11938699906366685297
-BLAS.ComplexFloat64.Mat.gbmvTDot.congr_simp	5540921200165055243
 BLAS.ComplexFloat64.Mat.gbmvTDot_eq	11311096743950192113
 BLAS.ComplexFloat64.Mat.gbmvTWith
 BLAS.ComplexFloat64.Mat.gemm
@@ -834,29 +720,24 @@ BLAS.ComplexFloat64.Mat.gemmCT
 BLAS.ComplexFloat64.Mat.gemmN
 BLAS.ComplexFloat64.Mat.gemmNC
 BLAS.ComplexFloat64.Mat.gemmNCol	10291246876594037721
-BLAS.ComplexFloat64.Mat.gemmNCol.congr_simp	15270107787081540511
 BLAS.ComplexFloat64.Mat.gemmNT
 BLAS.ComplexFloat64.Mat.gemmT
 BLAS.ComplexFloat64.Mat.gemmTAt
 BLAS.ComplexFloat64.Mat.gemmTC
 BLAS.ComplexFloat64.Mat.gemmTCol	18274120785844706615
-BLAS.ComplexFloat64.Mat.gemmTCol.congr_simp	1237067065015449730
 BLAS.ComplexFloat64.Mat.gemmTN
 BLAS.ComplexFloat64.Mat.gemmTSum
-BLAS.ComplexFloat64.Mat.gemmTSum.congr_simp	13777605676729193508
 BLAS.ComplexFloat64.Mat.gemmTT
 BLAS.ComplexFloat64.Mat.gemv
 BLAS.ComplexFloat64.Mat.gemvC
 BLAS.ComplexFloat64.Mat.gemvCols	13825774179061760904
 BLAS.ComplexFloat64.Mat.gemvT
 BLAS.ComplexFloat64.Mat.gemvTAt
-BLAS.ComplexFloat64.Mat.gemvTAt.congr_simp	7592276566832141136
 BLAS.ComplexFloat64.Mat.gemvTAt0
 BLAS.ComplexFloat64.Mat.gemvTData	4136159900834447130
 BLAS.ComplexFloat64.Mat.gemvTData_eq	6184173820107188795
 BLAS.ComplexFloat64.Mat.gemvTWith
 BLAS.ComplexFloat64.Mat.gerCol	16489742874316496742
-BLAS.ComplexFloat64.Mat.gerCol.congr_simp	17228581463178967415
 BLAS.ComplexFloat64.Mat.gerWith	11936901835666587928
 BLAS.ComplexFloat64.Mat.gerc
 BLAS.ComplexFloat64.Mat.geru
@@ -873,9 +754,9 @@ BLAS.ComplexFloat64.Mat.getElem_betaCol	3717450493542698789
 BLAS.ComplexFloat64.Mat.getElem_col	14082590786209237690
 BLAS.ComplexFloat64.Mat.getElem_congr	7011963481994553053
 BLAS.ComplexFloat64.Mat.getElem_def	1606450684858828951
-BLAS.ComplexFloat64.Mat.getElem_fold_col	11994727697177890770
-BLAS.ComplexFloat64.Mat.getElem_fold_of_inv	16331057669553000466
-BLAS.ComplexFloat64.Mat.getElem_fold_of_pointwise	13009184820781484562
+BLAS.ComplexFloat64.Mat.getElem_fold_col	9181553464891166341
+BLAS.ComplexFloat64.Mat.getElem_fold_of_inv	8943314055979549723
+BLAS.ComplexFloat64.Mat.getElem_fold_of_pointwise	2302899235350829744
 BLAS.ComplexFloat64.Mat.getElem_gbmv	8983712544596973411
 BLAS.ComplexFloat64.Mat.getElem_gbmvTWith	9487449961365386347
 BLAS.ComplexFloat64.Mat.getElem_gemm	13423078026029551276
@@ -989,81 +870,56 @@ BLAS.ComplexFloat64.Mat.getElem_zeroCol	12318200006516049415
 BLAS.ComplexFloat64.Mat.getElem_zipCol	5872830719802737940
 BLAS.ComplexFloat64.Mat.hbmv
 BLAS.ComplexFloat64.Mat.hbmvCol	2018936299598091486
-BLAS.ComplexFloat64.Mat.hbmvCol.congr_simp	15471814046726390487
 BLAS.ComplexFloat64.Mat.hbmvDot	12288664813360317716
-BLAS.ComplexFloat64.Mat.hbmvDot.congr_simp	2848824488888544297
 BLAS.ComplexFloat64.Mat.hbmvDot_eq	9449282706960348004
 BLAS.ComplexFloat64.Mat.hbmvStep
-BLAS.ComplexFloat64.Mat.hbmvStep.congr_simp	16668819236528933423
 BLAS.ComplexFloat64.Mat.hemm
 BLAS.ComplexFloat64.Mat.hemmAt
 BLAS.ComplexFloat64.Mat.hemmCol	2724667630029536403
-BLAS.ComplexFloat64.Mat.hemmCol.congr_simp	14020547332747635673
 BLAS.ComplexFloat64.Mat.hemmDot
-BLAS.ComplexFloat64.Mat.hemmDot.congr_simp	16724843501030897585
 BLAS.ComplexFloat64.Mat.hemmRight
 BLAS.ComplexFloat64.Mat.hemmRightCol	12787621411208289043
-BLAS.ComplexFloat64.Mat.hemmRightCol.congr_simp	6936037215163639986
 BLAS.ComplexFloat64.Mat.hemmRightInit
 BLAS.ComplexFloat64.Mat.hemmRow
 BLAS.ComplexFloat64.Mat.hemmRow_lt	14440562456677553689
 BLAS.ComplexFloat64.Mat.hemmStep	7137229083692124590
 BLAS.ComplexFloat64.Mat.hemmStepAt
-BLAS.ComplexFloat64.Mat.hemmStepAt.congr_simp	16198373809585719325
 BLAS.ComplexFloat64.Mat.hemv
 BLAS.ComplexFloat64.Mat.hemvCol	13049344814377962657
-BLAS.ComplexFloat64.Mat.hemvCol.congr_simp	6891839011648019528
 BLAS.ComplexFloat64.Mat.hemvDot
-BLAS.ComplexFloat64.Mat.hemvDot.congr_simp	12885937209171445984
 BLAS.ComplexFloat64.Mat.hemvStep
-BLAS.ComplexFloat64.Mat.hemvStep.congr_simp	541762369558569583
 BLAS.ComplexFloat64.Mat.her
 BLAS.ComplexFloat64.Mat.her2
 BLAS.ComplexFloat64.Mat.her2At
-BLAS.ComplexFloat64.Mat.her2At.congr_simp	5755508738907102366
 BLAS.ComplexFloat64.Mat.her2Col	3148576582925898201
-BLAS.ComplexFloat64.Mat.her2Col.congr_simp	10638927943856840043
 BLAS.ComplexFloat64.Mat.her2k
 BLAS.ComplexFloat64.Mat.her2kC
 BLAS.ComplexFloat64.Mat.her2kCAt
 BLAS.ComplexFloat64.Mat.her2kCDiag
 BLAS.ComplexFloat64.Mat.her2kCol	17364150269417374798
-BLAS.ComplexFloat64.Mat.her2kCol.congr_simp	14492338910782372685
 BLAS.ComplexFloat64.Mat.her2kStep	10752657714588678244
 BLAS.ComplexFloat64.Mat.her2kStepAt
-BLAS.ComplexFloat64.Mat.her2kStepAt.congr_simp	16301974630913578067
 BLAS.ComplexFloat64.Mat.herAt
-BLAS.ComplexFloat64.Mat.herAt.congr_simp	18364682282366772007
 BLAS.ComplexFloat64.Mat.herCol	7877470421297946464
-BLAS.ComplexFloat64.Mat.herCol.congr_simp	776575124009918343
 BLAS.ComplexFloat64.Mat.herk
 BLAS.ComplexFloat64.Mat.herkC
 BLAS.ComplexFloat64.Mat.herkCAt
 BLAS.ComplexFloat64.Mat.herkCDiag
 BLAS.ComplexFloat64.Mat.herkCol	3407830517113050324
-BLAS.ComplexFloat64.Mat.herkCol.congr_simp	5343569088732501895
 BLAS.ComplexFloat64.Mat.herkInitAt
 BLAS.ComplexFloat64.Mat.herkInitCol	3890783499998267491
-BLAS.ComplexFloat64.Mat.herkInitCol.congr_simp	2095415854306313953
 BLAS.ComplexFloat64.Mat.herkStep	10239907800371087780
 BLAS.ComplexFloat64.Mat.herkStepAt
-BLAS.ComplexFloat64.Mat.herkStepAt.congr_simp	5237747639458720076
 BLAS.ComplexFloat64.Mat.hermAt
-BLAS.ComplexFloat64.Mat.hermAt.congr_simp	72036465808842634
 BLAS.ComplexFloat64.Mat.hpmv
 BLAS.ComplexFloat64.Mat.hpmvCol	1796719242854468706
-BLAS.ComplexFloat64.Mat.hpmvCol.congr_simp	10731023874284399043
 BLAS.ComplexFloat64.Mat.hpmvDot	11570434041262782373
-BLAS.ComplexFloat64.Mat.hpmvDot.congr_simp	1005683841055363973
 BLAS.ComplexFloat64.Mat.hpmvDot_eq	4038864953286548499
 BLAS.ComplexFloat64.Mat.hpmvStep
-BLAS.ComplexFloat64.Mat.hpmvStep.congr_simp	7502101797732084312
 BLAS.ComplexFloat64.Mat.hpr
 BLAS.ComplexFloat64.Mat.hpr2
 BLAS.ComplexFloat64.Mat.hpr2Col	13939948472753521054
-BLAS.ComplexFloat64.Mat.hpr2Col.congr_simp	11826666829618517986
 BLAS.ComplexFloat64.Mat.hprCol	16031088710626318860
-BLAS.ComplexFloat64.Mat.hprCol.congr_simp	6750886624918856908
 BLAS.ComplexFloat64.Mat.inPTri_of_inTri	1228801300938282590
 BLAS.ComplexFloat64.Mat.inPTri_self	7001496116761914029
 BLAS.ComplexFloat64.Mat.inc_col	14648930029204923099
@@ -1077,15 +933,12 @@ BLAS.ComplexFloat64.Mat.ld
 BLAS.ComplexFloat64.Mat.ld_gerCol	15624442732796116159
 BLAS.ComplexFloat64.Mat.le_ld	8863865996744785367
 BLAS.ComplexFloat64.Mat.mapColIdx	14057965357566268236
-BLAS.ComplexFloat64.Mat.mapColIdx.congr_simp	7122679447103005148
 BLAS.ComplexFloat64.Mat.mapColSlice	12868370095740834217
-BLAS.ComplexFloat64.Mat.mapColSlice.congr_simp	4673982027961589544
 BLAS.ComplexFloat64.Mat.mem_gb	17650338601312965640
 BLAS.ComplexFloat64.Mat.mem_tb	12471416662854447436
 BLAS.ComplexFloat64.Mat.mem_tp	4886485849493236194
 BLAS.ComplexFloat64.Mat.mem_tri	7035045982872034804
 BLAS.ComplexFloat64.Mat.mk
-BLAS.ComplexFloat64.Mat.mk.congr_simp	13829205710841393308
 BLAS.ComplexFloat64.Mat.mk.inj	8672311925668283389
 BLAS.ComplexFloat64.Mat.mk.injEq	11636453912748384070
 BLAS.ComplexFloat64.Mat.mk.noConfusion
@@ -1097,7 +950,6 @@ BLAS.ComplexFloat64.Mat.not_inTri_self	9307714997103306922
 BLAS.ComplexFloat64.Mat.ofFn	5626585655071134598
 BLAS.ComplexFloat64.Mat.ofLd?	15996900305571361953
 BLAS.ComplexFloat64.Mat.ofVec
-BLAS.ComplexFloat64.Mat.ofVec.congr_simp	17076467703161908742
 BLAS.ComplexFloat64.Mat.off
 BLAS.ComplexFloat64.Mat.off_col	2374711544030684895
 BLAS.ComplexFloat64.Mat.off_gerCol	13057198289897624274
@@ -1108,64 +960,40 @@ BLAS.ComplexFloat64.Mat.pget0_eq	9483653407859550470
 BLAS.ComplexFloat64.Mat.rec
 BLAS.ComplexFloat64.Mat.recOn
 BLAS.ComplexFloat64.Mat.row
-BLAS.ComplexFloat64.Mat.row.congr_simp	683779764823744607
 BLAS.ComplexFloat64.Mat.rowScaled
-BLAS.ComplexFloat64.Mat.rowScaled.congr_simp	3195434896228087430
 BLAS.ComplexFloat64.Mat.rowVec
-BLAS.ComplexFloat64.Mat.rowVec.congr_simp	10396170119146870614
 BLAS.ComplexFloat64.Mat.setAt	564354450545997371
-BLAS.ComplexFloat64.Mat.setAt.congr_simp	13449798275303591496
 BLAS.ComplexFloat64.Mat.setColMap	9462542618094687877
-BLAS.ComplexFloat64.Mat.setColMap.congr_simp	2238662534141249098
 BLAS.ComplexFloat64.Mat.setDiag	10834904451603733492
-BLAS.ComplexFloat64.Mat.setDiag.congr_simp	15515968014561405914
 BLAS.ComplexFloat64.Mat.setReAt	9680808729946601728
-BLAS.ComplexFloat64.Mat.setReAt.congr_simp	15385240040318929267
 BLAS.ComplexFloat64.Mat.setTriCol	12058981256098314033
-BLAS.ComplexFloat64.Mat.setTriCol.congr_simp	9300716224918450371
 BLAS.ComplexFloat64.Mat.subCol	8758516888881755533
-BLAS.ComplexFloat64.Mat.subCol.congr_simp	14242366204175054441
 BLAS.ComplexFloat64.Mat.subColAt	14034967121895588701
-BLAS.ComplexFloat64.Mat.subColAt.congr_simp	15873731400007930777
 BLAS.ComplexFloat64.Mat.subColL	4099493960746504958
-BLAS.ComplexFloat64.Mat.subColL.congr_simp	13646070618461075263
 BLAS.ComplexFloat64.Mat.subColOf	3577456813088308679
-BLAS.ComplexFloat64.Mat.subColOf.congr_simp	14874695540923081479
 BLAS.ComplexFloat64.Mat.subColVec	16489742874316496742
-BLAS.ComplexFloat64.Mat.subColVec.congr_simp	5479899635661248989
 BLAS.ComplexFloat64.Mat.subVecAt	2031785732557163494
-BLAS.ComplexFloat64.Mat.subVecAt.congr_simp	13673207368666538352
 BLAS.ComplexFloat64.Mat.symAt
-BLAS.ComplexFloat64.Mat.symAt.congr_simp	16734768058867389671
 BLAS.ComplexFloat64.Mat.symm
 BLAS.ComplexFloat64.Mat.symmCol	2724667630029536403
-BLAS.ComplexFloat64.Mat.symmCol.congr_simp	4673482967307012845
 BLAS.ComplexFloat64.Mat.symmDot
-BLAS.ComplexFloat64.Mat.symmDot.congr_simp	10538354987392065816
 BLAS.ComplexFloat64.Mat.symmRight
 BLAS.ComplexFloat64.Mat.symmRightCol	12787621411208289043
-BLAS.ComplexFloat64.Mat.symmRightCol.congr_simp	8942753262331152778
 BLAS.ComplexFloat64.Mat.symmRightInit
 BLAS.ComplexFloat64.Mat.symmStep	7137229083692124590
 BLAS.ComplexFloat64.Mat.symmStepAt
-BLAS.ComplexFloat64.Mat.symmStepAt.congr_simp	4392247079021333267
 BLAS.ComplexFloat64.Mat.syr2k
 BLAS.ComplexFloat64.Mat.syr2kCol	6350266007704639440
-BLAS.ComplexFloat64.Mat.syr2kCol.congr_simp	14865296152484501975
 BLAS.ComplexFloat64.Mat.syr2kStep	10752657714588678244
 BLAS.ComplexFloat64.Mat.syr2kStepAt
-BLAS.ComplexFloat64.Mat.syr2kStepAt.congr_simp	15397316918519684485
 BLAS.ComplexFloat64.Mat.syr2kT
 BLAS.ComplexFloat64.Mat.syr2kTAt
 BLAS.ComplexFloat64.Mat.syrk
 BLAS.ComplexFloat64.Mat.syrkCol	462889387676280159
-BLAS.ComplexFloat64.Mat.syrkCol.congr_simp	16965665614238967904
 BLAS.ComplexFloat64.Mat.syrkInitAt
 BLAS.ComplexFloat64.Mat.syrkInitCol	3068604296152342677
-BLAS.ComplexFloat64.Mat.syrkInitCol.congr_simp	8184942497306245653
 BLAS.ComplexFloat64.Mat.syrkStep	17299333198165443353
 BLAS.ComplexFloat64.Mat.syrkStepAt
-BLAS.ComplexFloat64.Mat.syrkStepAt.congr_simp	13622756912317047420
 BLAS.ComplexFloat64.Mat.syrkT
 BLAS.ComplexFloat64.Mat.syrkTAt
 BLAS.ComplexFloat64.Mat.tbAr
@@ -1238,22 +1066,17 @@ BLAS.ComplexFloat64.Mat.triLo_add_triLen	14805898179079557125
 BLAS.ComplexFloat64.Mat.trmm
 BLAS.ComplexFloat64.Mat.trmmC
 BLAS.ComplexFloat64.Mat.trmmCol	6234746765031287237
-BLAS.ComplexFloat64.Mat.trmmCol.congr_simp	18414551957527246586
 BLAS.ComplexFloat64.Mat.trmmRight
 BLAS.ComplexFloat64.Mat.trmmRightC
 BLAS.ComplexFloat64.Mat.trmmRightCol	8115504641459300902
-BLAS.ComplexFloat64.Mat.trmmRightCol.congr_simp	14769306877573169917
 BLAS.ComplexFloat64.Mat.trmmRightT
 BLAS.ComplexFloat64.Mat.trmmRightTCol	3328235786284524772
-BLAS.ComplexFloat64.Mat.trmmRightTCol.congr_simp	9206713958023278309
 BLAS.ComplexFloat64.Mat.trmmRightTInit
 BLAS.ComplexFloat64.Mat.trmmRightTWith
 BLAS.ComplexFloat64.Mat.trmmStep	10248578122770293320
 BLAS.ComplexFloat64.Mat.trmmStepAt
-BLAS.ComplexFloat64.Mat.trmmStepAt.congr_simp	13812787644461034549
 BLAS.ComplexFloat64.Mat.trmmT
 BLAS.ComplexFloat64.Mat.trmmTDot
-BLAS.ComplexFloat64.Mat.trmmTDot.congr_simp	17690652906507283816
 BLAS.ComplexFloat64.Mat.trmmTWith
 BLAS.ComplexFloat64.Mat.trmv
 BLAS.ComplexFloat64.Mat.trmvC
@@ -1268,23 +1091,18 @@ BLAS.ComplexFloat64.Mat.trsmC
 BLAS.ComplexFloat64.Mat.trsmRight
 BLAS.ComplexFloat64.Mat.trsmRightC
 BLAS.ComplexFloat64.Mat.trsmRightLowerCol	4066180940846821793
-BLAS.ComplexFloat64.Mat.trsmRightLowerCol.congr_simp	8997845944496806897
 BLAS.ComplexFloat64.Mat.trsmRightT
 BLAS.ComplexFloat64.Mat.trsmRightTStep	16625046409616993415
-BLAS.ComplexFloat64.Mat.trsmRightTStep.congr_simp	14142741714863652908
 BLAS.ComplexFloat64.Mat.trsmRightTWith
 BLAS.ComplexFloat64.Mat.trsmRightUpperCol	4066180940846821793
-BLAS.ComplexFloat64.Mat.trsmRightUpperCol.congr_simp	3025345520550443924
 BLAS.ComplexFloat64.Mat.trsmT
 BLAS.ComplexFloat64.Mat.trsmTWith
 BLAS.ComplexFloat64.Mat.trsv
 BLAS.ComplexFloat64.Mat.trsvC
 BLAS.ComplexFloat64.Mat.trsvLLowerCol
-BLAS.ComplexFloat64.Mat.trsvLLowerCol.congr_simp	15795795660064371414
 BLAS.ComplexFloat64.Mat.trsvLLowerM
 BLAS.ComplexFloat64.Mat.trsvLLowerM.eq_def	15986968334190834293
 BLAS.ComplexFloat64.Mat.trsvLUpperCol
-BLAS.ComplexFloat64.Mat.trsvLUpperCol.congr_simp	11169429933583104434
 BLAS.ComplexFloat64.Mat.trsvLUpperM
 BLAS.ComplexFloat64.Mat.trsvLUpperM.eq_def	12264286048459164867
 BLAS.ComplexFloat64.Mat.trsvLWith
@@ -1295,14 +1113,12 @@ BLAS.ComplexFloat64.Mat.trsvT
 BLAS.ComplexFloat64.Mat.trsvTAscWith
 BLAS.ComplexFloat64.Mat.trsvTLowerAsc
 BLAS.ComplexFloat64.Mat.trsvTLowerAscCol
-BLAS.ComplexFloat64.Mat.trsvTLowerAscCol.congr_simp	8847479382251269261
 BLAS.ComplexFloat64.Mat.trsvTLowerAscM
 BLAS.ComplexFloat64.Mat.trsvTLowerAscM.eq_def	3486495880914659545
 BLAS.ComplexFloat64.Mat.trsvTLowerCol
 BLAS.ComplexFloat64.Mat.trsvTLowerM
 BLAS.ComplexFloat64.Mat.trsvTLowerM.eq_def	4169484831780930662
 BLAS.ComplexFloat64.Mat.trsvTUpperCol
-BLAS.ComplexFloat64.Mat.trsvTUpperCol.congr_simp	9684065379426024147
 BLAS.ComplexFloat64.Mat.trsvTUpperM
 BLAS.ComplexFloat64.Mat.trsvTUpperM.eq_def	8542227164112338376
 BLAS.ComplexFloat64.Mat.trsvTWith
@@ -1310,11 +1126,8 @@ BLAS.ComplexFloat64.Mat.trsvUpperCol
 BLAS.ComplexFloat64.Mat.trsvUpperM
 BLAS.ComplexFloat64.Mat.trsvUpperM.eq_def	14275731309556600066
 BLAS.ComplexFloat64.Mat.withColSlice	14566915082846346473
-BLAS.ComplexFloat64.Mat.withColSlice.congr_simp	176219224205863454
 BLAS.ComplexFloat64.Mat.zeroCol	10536808585766631438
-BLAS.ComplexFloat64.Mat.zeroCol.congr_simp	17882518512596890970
 BLAS.ComplexFloat64.Mat.zipCol	18338132633906865023
-BLAS.ComplexFloat64.Mat.zipCol.congr_simp	17500566300325719736
 BLAS.ComplexFloat64.Rotg
 BLAS.ComplexFloat64.Rotg.absSq
 BLAS.ComplexFloat64.Rotg.c
@@ -1335,10 +1148,8 @@ BLAS.ComplexFloat64.Rotg.s
 BLAS.ComplexFloat64.Vec
 BLAS.ComplexFloat64.Vec.acc	3942224254961874426
 BLAS.ComplexFloat64.Vec.accLoop	12171353428287789143
-BLAS.ComplexFloat64.Vec.accLoop.congr_simp	10846243142741767053
 BLAS.ComplexFloat64.Vec.accRev	3942224254961874426
 BLAS.ComplexFloat64.Vec.accRevLoop	6542351629632579922
-BLAS.ComplexFloat64.Vec.accRevLoop.congr_simp	6781369053783628372
 BLAS.ComplexFloat64.Vec.accRev_eq	1352469694965820786
 BLAS.ComplexFloat64.Vec.accWith	5261701818719457782
 BLAS.ComplexFloat64.Vec.accWith_eq	7274584735415986709
@@ -1365,9 +1176,7 @@ BLAS.ComplexFloat64.Vec.data
 BLAS.ComplexFloat64.Vec.data_ofArray	12198379508738393118
 BLAS.ComplexFloat64.Vec.data_slice	5503976534180483283
 BLAS.ComplexFloat64.Vec.dotFast	4572523040297321972
-BLAS.ComplexFloat64.Vec.dotFast.congr_simp	12205424347872802892
 BLAS.ComplexFloat64.Vec.dotLoop	5725825928074642290
-BLAS.ComplexFloat64.Vec.dotLoop.congr_simp	14536715577584921109
 BLAS.ComplexFloat64.Vec.dotWith	17965358518790003934
 BLAS.ComplexFloat64.Vec.dotWith_eq	1903021357379575396
 BLAS.ComplexFloat64.Vec.dotc	4633578552902366271
@@ -1384,8 +1193,8 @@ BLAS.ComplexFloat64.Vec.getElem_copy	3336389938747711384
 BLAS.ComplexFloat64.Vec.getElem_data_modifyAt2_of_ne	2935001442745054662
 BLAS.ComplexFloat64.Vec.getElem_def	13958845188041071434
 BLAS.ComplexFloat64.Vec.getElem_eq_of_eq	5547759054834166213
-BLAS.ComplexFloat64.Vec.getElem_fold_of_inv	4949568720788433291
-BLAS.ComplexFloat64.Vec.getElem_fold_of_pointwise	12050549980319220480
+BLAS.ComplexFloat64.Vec.getElem_fold_of_inv	12054746882001359445
+BLAS.ComplexFloat64.Vec.getElem_fold_of_pointwise	4644951653741934334
 BLAS.ComplexFloat64.Vec.getElem_ofArray	1894222987245567532
 BLAS.ComplexFloat64.Vec.getElem_ofFn	1553846750036747128
 BLAS.ComplexFloat64.Vec.getElem_of_data_eq_modifyAt2	6279646750839234949
@@ -1402,12 +1211,10 @@ BLAS.ComplexFloat64.Vec.iamax
 BLAS.ComplexFloat64.Vec.iamax!	16723617287622110119
 BLAS.ComplexFloat64.Vec.iamax!_eq	12139385076232178050
 BLAS.ComplexFloat64.Vec.iamax!_lt	17482265648463525513
-BLAS.ComplexFloat64.Vec.iamax.congr_simp	13558302477695022828
 BLAS.ComplexFloat64.Vec.iamax?
 BLAS.ComplexFloat64.Vec.iamax?_eq_none_iff	14010003506112185027
 BLAS.ComplexFloat64.Vec.iamax?_eq_some	2461219045023550595
 BLAS.ComplexFloat64.Vec.iamaxLoop	3309996135354207925
-BLAS.ComplexFloat64.Vec.iamaxLoop.congr_simp	11581416982826334562
 BLAS.ComplexFloat64.Vec.iamaxNaNLoop	9613207115718265004
 BLAS.ComplexFloat64.Vec.iamaxNaNLoop.congr_simp	15996806361290017849
 BLAS.ComplexFloat64.Vec.iamaxStep
@@ -1432,7 +1239,6 @@ BLAS.ComplexFloat64.Vec.length_toList	7731663701384348894
 BLAS.ComplexFloat64.Vec.loop_im	3102468334174983161
 BLAS.ComplexFloat64.Vec.loop_re	12670624334276935252
 BLAS.ComplexFloat64.Vec.mk
-BLAS.ComplexFloat64.Vec.mk.congr_simp	316348951096505691
 BLAS.ComplexFloat64.Vec.mk.inj	8804152575981384777
 BLAS.ComplexFloat64.Vec.mk.injEq	10651081124116859242
 BLAS.ComplexFloat64.Vec.mk.noConfusion
@@ -1441,12 +1247,9 @@ BLAS.ComplexFloat64.Vec.noConfusion
 BLAS.ComplexFloat64.Vec.noConfusionType
 BLAS.ComplexFloat64.Vec.nrm2	2095973883041814525
 BLAS.ComplexFloat64.Vec.nrm2Loop	15094637234900485189
-BLAS.ComplexFloat64.Vec.nrm2Loop.congr_simp	12040958258264482611
 BLAS.ComplexFloat64.Vec.nrm2Step
-BLAS.ComplexFloat64.Vec.nrm2Step.congr_simp	3161303202171239616
 BLAS.ComplexFloat64.Vec.nrm2_eq	2593922282030962313
 BLAS.ComplexFloat64.Vec.ofArray
-BLAS.ComplexFloat64.Vec.ofArray.congr_simp	17616172229088600644
 BLAS.ComplexFloat64.Vec.ofFn	12977280014330113407
 BLAS.ComplexFloat64.Vec.ofList	2607901546571886427
 BLAS.ComplexFloat64.Vec.ofStride?	7389135324274041834
@@ -1472,10 +1275,8 @@ BLAS.ComplexFloat64.Vec.rot
 BLAS.ComplexFloat64.Vec.rscal
 BLAS.ComplexFloat64.Vec.scal
 BLAS.ComplexFloat64.Vec.set	4673822792814599781
-BLAS.ComplexFloat64.Vec.set.congr_simp	3817245445211396451
 BLAS.ComplexFloat64.Vec.size_zipWithData	7101932932335202124
 BLAS.ComplexFloat64.Vec.slice
-BLAS.ComplexFloat64.Vec.slice.congr_simp	15265183516628502735
 BLAS.ComplexFloat64.Vec.swap	4178351188348802854
 BLAS.ComplexFloat64.Vec.swap_fst	1353995140085294308
 BLAS.ComplexFloat64.Vec.swap_snd	556956798532569239
@@ -1491,7 +1292,6 @@ BLAS.ComplexFloat64.Vec.uget.congr_simp	16350089243834073146
 BLAS.ComplexFloat64.Vec.uget_eq_getElem	1170207904668710378
 BLAS.ComplexFloat64.Vec.val_iamax	5070689409602312284
 BLAS.ComplexFloat64.Vec.withSlice	4849873943726231247
-BLAS.ComplexFloat64.Vec.withSlice.congr_simp	13761377644876238965
 BLAS.ComplexFloat64.Vec.zipWithData	5488883712606799184
 BLAS.ComplexFloat64.Vec.zipWithData_eq	8531636439786311865
 BLAS.ComplexFloat64.abs1
@@ -1590,7 +1390,6 @@ BLAS.Float32.Mat.bound	17628077239476978129
 BLAS.Float32.Mat.casesOn
 BLAS.Float32.Mat.col	17586278273866219054
 BLAS.Float32.Mat.colLoop	713948321804563144
-BLAS.Float32.Mat.colLoop.congr_simp	3272937487326559851
 BLAS.Float32.Mat.colLoop_eq	13877746877132425096
 BLAS.Float32.Mat.colLowerStep
 BLAS.Float32.Mat.colLowerTMulStep
@@ -1660,7 +1459,6 @@ BLAS.Float32.Mat.gbmv
 BLAS.Float32.Mat.gbmvAt
 BLAS.Float32.Mat.gbmvCol
 BLAS.Float32.Mat.gbmvCols	4041255126841202592
-BLAS.Float32.Mat.gbmvCols.congr_simp	13033766752257819656
 BLAS.Float32.Mat.gbmvCols_eq	4517484304216880573
 BLAS.Float32.Mat.gbmvData	9994666334092617645
 BLAS.Float32.Mat.gbmvData_eq	15327692965601242383
@@ -1671,7 +1469,6 @@ BLAS.Float32.Mat.gbmvTData	1839191828276555115
 BLAS.Float32.Mat.gbmvTData_eq	6552879079048531209
 BLAS.Float32.Mat.gbmvTDot
 BLAS.Float32.Mat.gbmvTDotU	4748895375962198434
-BLAS.Float32.Mat.gbmvTDotU.congr_simp	651627390553529035
 BLAS.Float32.Mat.gbmvTDotU_eq	3210688595539759775
 BLAS.Float32.Mat.gbmvTSumAt
 BLAS.Float32.Mat.gemm
@@ -1679,15 +1476,12 @@ BLAS.Float32.Mat.gemmAt
 BLAS.Float32.Mat.gemmBy	4247520259620132885
 BLAS.Float32.Mat.gemmBy_eq	7465760996748677069
 BLAS.Float32.Mat.gemmEntry
-BLAS.Float32.Mat.gemmEntry.congr_simp	7887421826391745104
 BLAS.Float32.Mat.gemmNT
 BLAS.Float32.Mat.gemmNTAt
 BLAS.Float32.Mat.gemmNTEntry
-BLAS.Float32.Mat.gemmNTEntry.congr_simp	2163473138916846021
 BLAS.Float32.Mat.gemmNaive
 BLAS.Float32.Mat.gemmSumAt
 BLAS.Float32.Mat.gemmSumEntry
-BLAS.Float32.Mat.gemmSumEntry.congr_simp	11688341867349084822
 BLAS.Float32.Mat.gemmTN
 BLAS.Float32.Mat.gemmTN1Data	10503411778923307281
 BLAS.Float32.Mat.gemmTN1Data.congr_simp	3517273008200922403
@@ -1698,7 +1492,6 @@ BLAS.Float32.Mat.gemmTN2Data_eq	9619854524713306204
 BLAS.Float32.Mat.gemmTNAt
 BLAS.Float32.Mat.gemmTNCol
 BLAS.Float32.Mat.gemmTNCols	6975001874519778039
-BLAS.Float32.Mat.gemmTNCols.congr_simp	15019550638742973263
 BLAS.Float32.Mat.gemmTNData	6975625273908957241
 BLAS.Float32.Mat.gemmTNData_eq	18377781932715640266
 BLAS.Float32.Mat.gemmTNEntry
@@ -1707,13 +1500,11 @@ BLAS.Float32.Mat.gemmTSumAt
 BLAS.Float32.Mat.gemmTSums12	8198490035352547497
 BLAS.Float32.Mat.gemmTSums12.congr_simp	9776924869373852050
 BLAS.Float32.Mat.gemmTSums2	2401945456582993384
-BLAS.Float32.Mat.gemmTSums2.congr_simp	10069968689712942451
 BLAS.Float32.Mat.gemmTSums42	11652048715009243115
 BLAS.Float32.Mat.gemmTSums42.congr_simp	3798632326920330905
 BLAS.Float32.Mat.gemmTT
 BLAS.Float32.Mat.gemmTTAt
 BLAS.Float32.Mat.gemmTTEntry
-BLAS.Float32.Mat.gemmTTEntry.congr_simp	16031725214724537756
 BLAS.Float32.Mat.gemmTVal
 BLAS.Float32.Mat.gemm_eq_gemmNaive	2053835108818851582
 BLAS.Float32.Mat.gemmtr
@@ -1725,7 +1516,6 @@ BLAS.Float32.Mat.gemmtrData	11748748989919666159
 BLAS.Float32.Mat.gemmtrData_eq	15271264677713541448
 BLAS.Float32.Mat.gemmtrEntryAt
 BLAS.Float32.Mat.gemmtrLoop	10880005577587937747
-BLAS.Float32.Mat.gemmtrLoop.congr_simp	5079480483762411147
 BLAS.Float32.Mat.gemmtrNT
 BLAS.Float32.Mat.gemmtrTN
 BLAS.Float32.Mat.gemmtrTNAt
@@ -1739,11 +1529,9 @@ BLAS.Float32.Mat.gemv
 BLAS.Float32.Mat.gemvAt
 BLAS.Float32.Mat.gemvCol
 BLAS.Float32.Mat.gemvCols	3393871273670993453
-BLAS.Float32.Mat.gemvCols.congr_simp	13038875741666011514
 BLAS.Float32.Mat.gemvData	10600175853236751909
 BLAS.Float32.Mat.gemvData_eq	5811500596991565160
 BLAS.Float32.Mat.gemvScale	13935605090383752636
-BLAS.Float32.Mat.gemvScale.congr_simp	6417880126817400595
 BLAS.Float32.Mat.gemvSumAt
 BLAS.Float32.Mat.gemvSweep1	10332733658909109187
 BLAS.Float32.Mat.gemvSweep1.congr_simp	14813668815966726965
@@ -2010,14 +1798,12 @@ BLAS.Float32.Mat.sbmvData	10190547859248147838
 BLAS.Float32.Mat.sbmvData_eq	1821841258819993734
 BLAS.Float32.Mat.sbmvLowerAt
 BLAS.Float32.Mat.sbmvLowerData	13891422269779215487
-BLAS.Float32.Mat.sbmvLowerData.congr_simp	3386381160623672059
 BLAS.Float32.Mat.sbmvLowerData_eq	2220165134939492154
 BLAS.Float32.Mat.sbmvLowerData_eq_iterRange	2742180039969917978
 BLAS.Float32.Mat.sbmvLowerDot
 BLAS.Float32.Mat.sbmvLowerStep
 BLAS.Float32.Mat.sbmvUpperAt
 BLAS.Float32.Mat.sbmvUpperData	13891422269779215487
-BLAS.Float32.Mat.sbmvUpperData.congr_simp	18319064107480077313
 BLAS.Float32.Mat.sbmvUpperData_eq	5532226270928493162
 BLAS.Float32.Mat.sbmvUpperData_eq_iterRange	17184959247544877502
 BLAS.Float32.Mat.sbmvUpperDot
@@ -2040,14 +1826,12 @@ BLAS.Float32.Mat.spmvData	16509526676008942687
 BLAS.Float32.Mat.spmvData_eq	8589690210938808566
 BLAS.Float32.Mat.spmvLowerAt
 BLAS.Float32.Mat.spmvLowerData	5480728427477849
-BLAS.Float32.Mat.spmvLowerData.congr_simp	11452845920906119845
 BLAS.Float32.Mat.spmvLowerData_eq	4493260782329333952
 BLAS.Float32.Mat.spmvLowerData_eq_iterRange	10711216984555958967
 BLAS.Float32.Mat.spmvLowerDot
 BLAS.Float32.Mat.spmvLowerStep
 BLAS.Float32.Mat.spmvUpperAt
 BLAS.Float32.Mat.spmvUpperData	5480728427477849
-BLAS.Float32.Mat.spmvUpperData.congr_simp	15716303539392269003
 BLAS.Float32.Mat.spmvUpperData_eq	10640336874699893889
 BLAS.Float32.Mat.spmvUpperData_eq_iterRange	3286039575221019366
 BLAS.Float32.Mat.spmvUpperDot
@@ -2087,7 +1871,6 @@ BLAS.Float32.Mat.symm4Data.congr_simp	10732381772855328916
 BLAS.Float32.Mat.symm4Data_eq	15916306874495778274
 BLAS.Float32.Mat.symmAt
 BLAS.Float32.Mat.symmCols	233345904537823706
-BLAS.Float32.Mat.symmCols.congr_simp	15790445670973147037
 BLAS.Float32.Mat.symmData	7581513072612372813
 BLAS.Float32.Mat.symmData_eq	6999488156231120643
 BLAS.Float32.Mat.symmDiag
@@ -2108,7 +1891,6 @@ BLAS.Float32.Mat.symmRightColLoop	9163215393063451131
 BLAS.Float32.Mat.symmRightColLoop.congr_simp	7080247283462734677
 BLAS.Float32.Mat.symmRightColLoop_eq	2743633370060970263
 BLAS.Float32.Mat.symmRightCols	12448148889426981476
-BLAS.Float32.Mat.symmRightCols.congr_simp	7092833709018738556
 BLAS.Float32.Mat.symmRightData	3092083916697270953
 BLAS.Float32.Mat.symmRightData_eq	13793195456994341400
 BLAS.Float32.Mat.symmRightK
@@ -2131,17 +1913,14 @@ BLAS.Float32.Mat.symvData	14527200799420001853
 BLAS.Float32.Mat.symvData_eq	14018671401409154578
 BLAS.Float32.Mat.symvLowerAt
 BLAS.Float32.Mat.symvLowerData	4399444769853543149
-BLAS.Float32.Mat.symvLowerData.congr_simp	10776185728510652227
 BLAS.Float32.Mat.symvLowerData_eq	524984148328016630
 BLAS.Float32.Mat.symvLowerData_eq_iterRange	13818972999624690750
 BLAS.Float32.Mat.symvLowerDot
 BLAS.Float32.Mat.symvLowerStep
 BLAS.Float32.Mat.symvScale	13935605090383752636
-BLAS.Float32.Mat.symvScale.congr_simp	1442232485980294136
 BLAS.Float32.Mat.symvScale_eq	5707657706108070645
 BLAS.Float32.Mat.symvUpperAt
 BLAS.Float32.Mat.symvUpperData	4399444769853543149
-BLAS.Float32.Mat.symvUpperData.congr_simp	15038927266100676809
 BLAS.Float32.Mat.symvUpperData_eq	15052424629722097356
 BLAS.Float32.Mat.symvUpperData_eq_iterRange	9320705567839019914
 BLAS.Float32.Mat.symvUpperDot
@@ -2160,7 +1939,6 @@ BLAS.Float32.Mat.syr2kColData_eq	5893188680103429971
 BLAS.Float32.Mat.syr2kData	9828640177870447063
 BLAS.Float32.Mat.syr2kData_eq	16055138159835449303
 BLAS.Float32.Mat.syr2kLoop	7053054214514781248
-BLAS.Float32.Mat.syr2kLoop.congr_simp	10412413229658495917
 BLAS.Float32.Mat.syr2kT
 BLAS.Float32.Mat.syr2kTAt
 BLAS.Float32.Mat.syr2kTData	14314566452830204288
@@ -2184,7 +1962,6 @@ BLAS.Float32.Mat.syrkColData_eq	12984343391548457883
 BLAS.Float32.Mat.syrkData	8883264126220624964
 BLAS.Float32.Mat.syrkData_eq	18313457551108114865
 BLAS.Float32.Mat.syrkLoop	4910941268931514442
-BLAS.Float32.Mat.syrkLoop.congr_simp	9975636928891153541
 BLAS.Float32.Mat.syrkRest0
 BLAS.Float32.Mat.syrkRest1
 BLAS.Float32.Mat.syrkRows
@@ -2368,7 +2145,6 @@ BLAS.Float32.Mat.trmmTCol
 BLAS.Float32.Mat.trmmTData	13681221207874597122
 BLAS.Float32.Mat.trmmTData_eq	11996222216899131732
 BLAS.Float32.Mat.trmmTLoop4	6839122397567535957
-BLAS.Float32.Mat.trmmTLoop4.congr_simp	1664224528004765003
 BLAS.Float32.Mat.trmmTLower4Data	8490717386400511694
 BLAS.Float32.Mat.trmmTLower4Data_eq	1254229846584066408
 BLAS.Float32.Mat.trmmTUpper4Data	8490717386400511694
@@ -2415,7 +2191,6 @@ BLAS.Float32.Mat.trsmAt
 BLAS.Float32.Mat.trsmData	13681221207874597122
 BLAS.Float32.Mat.trsmData_eq	12909030603672419484
 BLAS.Float32.Mat.trsmLoop	12404349324380169953
-BLAS.Float32.Mat.trsmLoop.congr_simp	8151620037463601212
 BLAS.Float32.Mat.trsmRight
 BLAS.Float32.Mat.trsmRightAt
 BLAS.Float32.Mat.trsmRightData	1373516337073646144
@@ -2433,7 +2208,6 @@ BLAS.Float32.Mat.trsmRightTColModel
 BLAS.Float32.Mat.trsmRightTData	1373516337073646144
 BLAS.Float32.Mat.trsmRightTData_eq	8381145599470639595
 BLAS.Float32.Mat.trsmRightTLoop	10070193679321538063
-BLAS.Float32.Mat.trsmRightTLoop.congr_simp	3821378451039616094
 BLAS.Float32.Mat.trsmRightTLower	1678275571759113703
 BLAS.Float32.Mat.trsmRightTLowerData	17939407155284356319
 BLAS.Float32.Mat.trsmRightTLowerData_eq	15280835527041678898
@@ -2456,9 +2230,7 @@ BLAS.Float32.Mat.trsmTAt
 BLAS.Float32.Mat.trsmTData	13681221207874597122
 BLAS.Float32.Mat.trsmTData_eq	2904113371018440510
 BLAS.Float32.Mat.trsmTLoop	7925777476957034947
-BLAS.Float32.Mat.trsmTLoop.congr_simp	14576353525393753913
 BLAS.Float32.Mat.trsmTLoop4	6839122397567535957
-BLAS.Float32.Mat.trsmTLoop4.congr_simp	4910355031485228814
 BLAS.Float32.Mat.trsmTLower4Data	8490717386400511694
 BLAS.Float32.Mat.trsmTLower4Data_eq	3292142213313637829
 BLAS.Float32.Mat.trsmTUpper4Data	8490717386400511694
@@ -2506,7 +2278,6 @@ BLAS.Float32.Mat.trsvUpperStep
 BLAS.Float32.Mat.trsvUpper_eq	5672093577801663533
 BLAS.Float32.Mat.uget	378011102063302614
 BLAS.Float32.Mat.uget.congr_simp	14762962790868759779
-BLAS.Float32.Mat.uget.congr_simp	14762962790868759779
 BLAS.Float32.Mat.uget_eq_getElem	1650053833924710336
 BLAS.Float32.Mat.unitLower
 BLAS.Float32.Mat.unitLowerBand
@@ -2538,14 +2309,12 @@ BLAS.Float32.PMat.gemmColTerms.congr_simp	6958784476272024099
 BLAS.Float32.PMat.gemmCols	10689487576270383980
 BLAS.Float32.PMat.gemmCols.congr_simp	13109096347391069769
 BLAS.Float32.PMat.gemmEntry
-BLAS.Float32.PMat.gemmEntry.congr_simp	5386465968214128199
 BLAS.Float32.PMat.gemmModel	14610194743846382946
 BLAS.Float32.PMat.gemmPairTerms	15459946508752828625
 BLAS.Float32.PMat.gemmPairTerms.congr_simp	3090190294911260866
 BLAS.Float32.PMat.gemmRowBlocks	6192817786183786306
 BLAS.Float32.PMat.gemmRowBlocks.congr_simp	309232859237281424
 BLAS.Float32.PMat.gemmTermBlocks	8364358808815905343
-BLAS.Float32.PMat.gemmTermBlocks.congr_simp	15132339135624940533
 BLAS.Float32.PMat.gemm_eq	3268574843258605395
 BLAS.Float32.PMat.getElem_def	5931574714678622946
 BLAS.Float32.PMat.getElem_gemm	16472064980012927089
@@ -2554,7 +2323,6 @@ BLAS.Float32.PMat.getElem_ofFn	9697419612430125843
 BLAS.Float32.PMat.index_lt	9131648391940250710
 BLAS.Float32.PMat.instGetElemProdNatFloat32AndLtFstSnd
 BLAS.Float32.PMat.mk
-BLAS.Float32.PMat.mk.congr_simp	5112959661418421124
 BLAS.Float32.PMat.mk.inj	335285328765190804
 BLAS.Float32.PMat.mk.injEq	6347330450751410046
 BLAS.Float32.PMat.mk.noConfusion
@@ -2805,14 +2573,11 @@ BLAS.Float32.Vec.iamax
 BLAS.Float32.Vec.iamax!	9065147372716317151
 BLAS.Float32.Vec.iamax!_eq	13201771615770469916
 BLAS.Float32.Vec.iamax!_lt	7342703941930807033
-BLAS.Float32.Vec.iamax.congr_simp	9869657929067319811
 BLAS.Float32.Vec.iamax?
 BLAS.Float32.Vec.iamax?_eq_none_iff	15713791584214393969
 BLAS.Float32.Vec.iamax?_eq_some	7923823084923036562
 BLAS.Float32.Vec.iamaxLoop	1900090627292079645
-BLAS.Float32.Vec.iamaxLoop.congr_simp	10748531717377338121
 BLAS.Float32.Vec.iamaxStep
-BLAS.Float32.Vec.iamaxStep.congr_simp	7746643547894910230
 BLAS.Float32.Vec.idx_stride	6778982662565179270
 BLAS.Float32.Vec.inc
 BLAS.Float32.Vec.inc_axpby	15689371457667967501
@@ -2829,7 +2594,6 @@ BLAS.Float32.Vec.loop_idx	15006723956009235002
 BLAS.Float32.Vec.lowerPacked
 BLAS.Float32.Vec.lowerPacked_eq	14731334056751739112
 BLAS.Float32.Vec.mk
-BLAS.Float32.Vec.mk.congr_simp	7920554920876278296
 BLAS.Float32.Vec.mk.inj	16913019149452447737
 BLAS.Float32.Vec.mk.injEq	4682298396501350336
 BLAS.Float32.Vec.mk.noConfusion
@@ -2839,12 +2603,9 @@ BLAS.Float32.Vec.noConfusionType
 BLAS.Float32.Vec.nrm2	15382975197811629994
 BLAS.Float32.Vec.nrm2Finish
 BLAS.Float32.Vec.nrm2Loop	8718549195343187968
-BLAS.Float32.Vec.nrm2Loop.congr_simp	14800822345046192573
 BLAS.Float32.Vec.nrm2Step
-BLAS.Float32.Vec.nrm2Step.congr_simp	14555511197293564991
 BLAS.Float32.Vec.nrm2_eq	18053284977954481019
 BLAS.Float32.Vec.ofArray
-BLAS.Float32.Vec.ofArray.congr_simp	10814275801889955078
 BLAS.Float32.Vec.ofFn	10397642031323460703
 BLAS.Float32.Vec.ofList	6721037685664472088
 BLAS.Float32.Vec.ofStride?	16443476741428715174
@@ -3159,7 +2920,6 @@ BLAS.Float64.Mat.bound	8415831351248833281
 BLAS.Float64.Mat.casesOn
 BLAS.Float64.Mat.col	14708078261487569189
 BLAS.Float64.Mat.colLoop	11251468205113592070
-BLAS.Float64.Mat.colLoop.congr_simp	9080820713232544423
 BLAS.Float64.Mat.colLoop_eq	5287045849583503505
 BLAS.Float64.Mat.colLowerStep
 BLAS.Float64.Mat.colLowerTMulStep
@@ -3229,7 +2989,6 @@ BLAS.Float64.Mat.gbmv
 BLAS.Float64.Mat.gbmvAt
 BLAS.Float64.Mat.gbmvCol
 BLAS.Float64.Mat.gbmvCols	6325464660447104582
-BLAS.Float64.Mat.gbmvCols.congr_simp	7372242923642253223
 BLAS.Float64.Mat.gbmvCols_eq	1124220887937513618
 BLAS.Float64.Mat.gbmvData	7999867277704960409
 BLAS.Float64.Mat.gbmvData_eq	276174143083493749
@@ -3240,7 +2999,6 @@ BLAS.Float64.Mat.gbmvTData	3611219059024011363
 BLAS.Float64.Mat.gbmvTData_eq	16798921382284331146
 BLAS.Float64.Mat.gbmvTDot
 BLAS.Float64.Mat.gbmvTDotU	10493506434559552364
-BLAS.Float64.Mat.gbmvTDotU.congr_simp	743189867520359902
 BLAS.Float64.Mat.gbmvTDotU_eq	6016757982068613104
 BLAS.Float64.Mat.gbmvTSumAt
 BLAS.Float64.Mat.gemm
@@ -3248,15 +3006,12 @@ BLAS.Float64.Mat.gemmAt
 BLAS.Float64.Mat.gemmBy	15678329407338472298
 BLAS.Float64.Mat.gemmBy_eq	18068292825374312600
 BLAS.Float64.Mat.gemmEntry
-BLAS.Float64.Mat.gemmEntry.congr_simp	10391791792139266067
 BLAS.Float64.Mat.gemmNT
 BLAS.Float64.Mat.gemmNTAt
 BLAS.Float64.Mat.gemmNTEntry
-BLAS.Float64.Mat.gemmNTEntry.congr_simp	16385062486063055429
 BLAS.Float64.Mat.gemmNaive
 BLAS.Float64.Mat.gemmSumAt
 BLAS.Float64.Mat.gemmSumEntry
-BLAS.Float64.Mat.gemmSumEntry.congr_simp	1562883921439776867
 BLAS.Float64.Mat.gemmTN
 BLAS.Float64.Mat.gemmTN1Data	8182619725028041659
 BLAS.Float64.Mat.gemmTN1Data.congr_simp	3505055397150682255
@@ -3267,7 +3022,6 @@ BLAS.Float64.Mat.gemmTN2Data_eq	6192147606674157812
 BLAS.Float64.Mat.gemmTNAt
 BLAS.Float64.Mat.gemmTNCol
 BLAS.Float64.Mat.gemmTNCols	15625253739610463588
-BLAS.Float64.Mat.gemmTNCols.congr_simp	7172012058481631545
 BLAS.Float64.Mat.gemmTNData	17396477500877244054
 BLAS.Float64.Mat.gemmTNData_eq	4084747400578892086
 BLAS.Float64.Mat.gemmTNEntry
@@ -3276,13 +3030,11 @@ BLAS.Float64.Mat.gemmTSumAt
 BLAS.Float64.Mat.gemmTSums12	1476317678826030605
 BLAS.Float64.Mat.gemmTSums12.congr_simp	11184420965298032767
 BLAS.Float64.Mat.gemmTSums2	9950301756803982331
-BLAS.Float64.Mat.gemmTSums2.congr_simp	277786716769227331
 BLAS.Float64.Mat.gemmTSums42	3287951527289449344
 BLAS.Float64.Mat.gemmTSums42.congr_simp	5380765971167057473
 BLAS.Float64.Mat.gemmTT
 BLAS.Float64.Mat.gemmTTAt
 BLAS.Float64.Mat.gemmTTEntry
-BLAS.Float64.Mat.gemmTTEntry.congr_simp	7116674944546419300
 BLAS.Float64.Mat.gemmTVal
 BLAS.Float64.Mat.gemm_eq_gemmNaive	14068004193250557451
 BLAS.Float64.Mat.gemmtr
@@ -3294,7 +3046,6 @@ BLAS.Float64.Mat.gemmtrData	14898692371942229869
 BLAS.Float64.Mat.gemmtrData_eq	10596008490156292400
 BLAS.Float64.Mat.gemmtrEntryAt
 BLAS.Float64.Mat.gemmtrLoop	10143516117326279097
-BLAS.Float64.Mat.gemmtrLoop.congr_simp	17897764013853290235
 BLAS.Float64.Mat.gemmtrNT
 BLAS.Float64.Mat.gemmtrTN
 BLAS.Float64.Mat.gemmtrTNAt
@@ -3308,11 +3059,9 @@ BLAS.Float64.Mat.gemv
 BLAS.Float64.Mat.gemvAt
 BLAS.Float64.Mat.gemvCol
 BLAS.Float64.Mat.gemvCols	17915364538453174687
-BLAS.Float64.Mat.gemvCols.congr_simp	5738422552974288650
 BLAS.Float64.Mat.gemvData	12208383603362515248
 BLAS.Float64.Mat.gemvData_eq	2757090836393521232
 BLAS.Float64.Mat.gemvScale	7992215540190506865
-BLAS.Float64.Mat.gemvScale.congr_simp	14379479719226785117
 BLAS.Float64.Mat.gemvSumAt
 BLAS.Float64.Mat.gemvSweep1	2948054793232298586
 BLAS.Float64.Mat.gemvSweep1.congr_simp	13039180060260722359
@@ -3579,14 +3328,12 @@ BLAS.Float64.Mat.sbmvData	958435555159444846
 BLAS.Float64.Mat.sbmvData_eq	13971504596916094493
 BLAS.Float64.Mat.sbmvLowerAt
 BLAS.Float64.Mat.sbmvLowerData	4671659457032872560
-BLAS.Float64.Mat.sbmvLowerData.congr_simp	1401191483180033849
 BLAS.Float64.Mat.sbmvLowerData_eq	16944937857795633393
 BLAS.Float64.Mat.sbmvLowerData_eq_iterRange	1923630403360661621
 BLAS.Float64.Mat.sbmvLowerDot
 BLAS.Float64.Mat.sbmvLowerStep
 BLAS.Float64.Mat.sbmvUpperAt
 BLAS.Float64.Mat.sbmvUpperData	4671659457032872560
-BLAS.Float64.Mat.sbmvUpperData.congr_simp	8589953434358564739
 BLAS.Float64.Mat.sbmvUpperData_eq	14000560683399621066
 BLAS.Float64.Mat.sbmvUpperData_eq_iterRange	13914945263701142050
 BLAS.Float64.Mat.sbmvUpperDot
@@ -3609,14 +3356,12 @@ BLAS.Float64.Mat.spmvData	5281530044770458467
 BLAS.Float64.Mat.spmvData_eq	7031714860606632863
 BLAS.Float64.Mat.spmvLowerAt
 BLAS.Float64.Mat.spmvLowerData	9256444169560694489
-BLAS.Float64.Mat.spmvLowerData.congr_simp	1237724383171464909
 BLAS.Float64.Mat.spmvLowerData_eq	4705660072204221031
 BLAS.Float64.Mat.spmvLowerData_eq_iterRange	11403633314326724566
 BLAS.Float64.Mat.spmvLowerDot
 BLAS.Float64.Mat.spmvLowerStep
 BLAS.Float64.Mat.spmvUpperAt
 BLAS.Float64.Mat.spmvUpperData	9256444169560694489
-BLAS.Float64.Mat.spmvUpperData.congr_simp	6476415513528035115
 BLAS.Float64.Mat.spmvUpperData_eq	14569418273470062698
 BLAS.Float64.Mat.spmvUpperData_eq_iterRange	9891842128768618631
 BLAS.Float64.Mat.spmvUpperDot
@@ -3656,7 +3401,6 @@ BLAS.Float64.Mat.symm4Data.congr_simp	16568250968705574033
 BLAS.Float64.Mat.symm4Data_eq	10419826335923348795
 BLAS.Float64.Mat.symmAt
 BLAS.Float64.Mat.symmCols	2779704480163552940
-BLAS.Float64.Mat.symmCols.congr_simp	2011043111243664233
 BLAS.Float64.Mat.symmData	8062488436970760357
 BLAS.Float64.Mat.symmData_eq	6213384709123253974
 BLAS.Float64.Mat.symmDiag
@@ -3677,7 +3421,6 @@ BLAS.Float64.Mat.symmRightColLoop	10367665887746833502
 BLAS.Float64.Mat.symmRightColLoop.congr_simp	13137079269289250227
 BLAS.Float64.Mat.symmRightColLoop_eq	7630151365463820132
 BLAS.Float64.Mat.symmRightCols	10953135774203572387
-BLAS.Float64.Mat.symmRightCols.congr_simp	18394293750243029352
 BLAS.Float64.Mat.symmRightData	7756802346372491194
 BLAS.Float64.Mat.symmRightData_eq	17453947279227250907
 BLAS.Float64.Mat.symmRightK
@@ -3700,17 +3443,14 @@ BLAS.Float64.Mat.symvData	14590275311088196195
 BLAS.Float64.Mat.symvData_eq	600229855842882246
 BLAS.Float64.Mat.symvLowerAt
 BLAS.Float64.Mat.symvLowerData	4403424879982359582
-BLAS.Float64.Mat.symvLowerData.congr_simp	13819722428564919807
 BLAS.Float64.Mat.symvLowerData_eq	17964095277671314234
 BLAS.Float64.Mat.symvLowerData_eq_iterRange	8238503619601737576
 BLAS.Float64.Mat.symvLowerDot
 BLAS.Float64.Mat.symvLowerStep
 BLAS.Float64.Mat.symvScale	7992215540190506865
-BLAS.Float64.Mat.symvScale.congr_simp	15745857589319030686
 BLAS.Float64.Mat.symvScale_eq	13396716836622545695
 BLAS.Float64.Mat.symvUpperAt
 BLAS.Float64.Mat.symvUpperData	4403424879982359582
-BLAS.Float64.Mat.symvUpperData.congr_simp	15530168125681685998
 BLAS.Float64.Mat.symvUpperData_eq	4109788728100487112
 BLAS.Float64.Mat.symvUpperData_eq_iterRange	6701267479615764362
 BLAS.Float64.Mat.symvUpperDot
@@ -3729,7 +3469,6 @@ BLAS.Float64.Mat.syr2kColData_eq	13386964891331911513
 BLAS.Float64.Mat.syr2kData	9852392844036493
 BLAS.Float64.Mat.syr2kData_eq	12797894634438195777
 BLAS.Float64.Mat.syr2kLoop	10412585223488691757
-BLAS.Float64.Mat.syr2kLoop.congr_simp	11688365838575396231
 BLAS.Float64.Mat.syr2kT
 BLAS.Float64.Mat.syr2kTAt
 BLAS.Float64.Mat.syr2kTData	4736979822200008584
@@ -3753,7 +3492,6 @@ BLAS.Float64.Mat.syrkColData_eq	16260328263201837454
 BLAS.Float64.Mat.syrkData	5797288874853051491
 BLAS.Float64.Mat.syrkData_eq	13434996107568720620
 BLAS.Float64.Mat.syrkLoop	13459787398163295871
-BLAS.Float64.Mat.syrkLoop.congr_simp	14125405777365185165
 BLAS.Float64.Mat.syrkRest0
 BLAS.Float64.Mat.syrkRest1
 BLAS.Float64.Mat.syrkRows
@@ -3937,7 +3675,6 @@ BLAS.Float64.Mat.trmmTCol
 BLAS.Float64.Mat.trmmTData	10272966340285944746
 BLAS.Float64.Mat.trmmTData_eq	9021784763961353862
 BLAS.Float64.Mat.trmmTLoop4	15063831949357068178
-BLAS.Float64.Mat.trmmTLoop4.congr_simp	718799298466659691
 BLAS.Float64.Mat.trmmTLower4Data	18160611991701369957
 BLAS.Float64.Mat.trmmTLower4Data_eq	18290819730538438971
 BLAS.Float64.Mat.trmmTUpper4Data	18160611991701369957
@@ -3984,7 +3721,6 @@ BLAS.Float64.Mat.trsmAt
 BLAS.Float64.Mat.trsmData	10272966340285944746
 BLAS.Float64.Mat.trsmData_eq	362653645162752937
 BLAS.Float64.Mat.trsmLoop	7013322821806994399
-BLAS.Float64.Mat.trsmLoop.congr_simp	1965063896088276033
 BLAS.Float64.Mat.trsmRight
 BLAS.Float64.Mat.trsmRightAt
 BLAS.Float64.Mat.trsmRightData	1305141920507720484
@@ -4002,7 +3738,6 @@ BLAS.Float64.Mat.trsmRightTColModel
 BLAS.Float64.Mat.trsmRightTData	1305141920507720484
 BLAS.Float64.Mat.trsmRightTData_eq	149883109456020371
 BLAS.Float64.Mat.trsmRightTLoop	16797254761838641339
-BLAS.Float64.Mat.trsmRightTLoop.congr_simp	659425006702814735
 BLAS.Float64.Mat.trsmRightTLower	17722021393910286960
 BLAS.Float64.Mat.trsmRightTLowerData	1475444584544337779
 BLAS.Float64.Mat.trsmRightTLowerData_eq	8004790188932701717
@@ -4025,9 +3760,7 @@ BLAS.Float64.Mat.trsmTAt
 BLAS.Float64.Mat.trsmTData	10272966340285944746
 BLAS.Float64.Mat.trsmTData_eq	5031735864342718092
 BLAS.Float64.Mat.trsmTLoop	9174312988067554435
-BLAS.Float64.Mat.trsmTLoop.congr_simp	10698989581084896125
 BLAS.Float64.Mat.trsmTLoop4	15063831949357068178
-BLAS.Float64.Mat.trsmTLoop4.congr_simp	18144797232270981720
 BLAS.Float64.Mat.trsmTLower4Data	18160611991701369957
 BLAS.Float64.Mat.trsmTLower4Data_eq	5814000752240738599
 BLAS.Float64.Mat.trsmTUpper4Data	18160611991701369957
@@ -4075,7 +3808,6 @@ BLAS.Float64.Mat.trsvUpperStep
 BLAS.Float64.Mat.trsvUpper_eq	5366161047925957343
 BLAS.Float64.Mat.uget	3331921229554433913
 BLAS.Float64.Mat.uget.congr_simp	3768561997935115255
-BLAS.Float64.Mat.uget.congr_simp	3768561997935115255
 BLAS.Float64.Mat.uget_eq_getElem	14826715388520980447
 BLAS.Float64.Mat.unitLower
 BLAS.Float64.Mat.unitLowerBand
@@ -4107,14 +3839,12 @@ BLAS.Float64.PMat.gemmColTerms.congr_simp	9231174158330023365
 BLAS.Float64.PMat.gemmCols	3530729096184611802
 BLAS.Float64.PMat.gemmCols.congr_simp	11760288357637996073
 BLAS.Float64.PMat.gemmEntry
-BLAS.Float64.PMat.gemmEntry.congr_simp	6158112212660548654
 BLAS.Float64.PMat.gemmModel	11864631546839909716
 BLAS.Float64.PMat.gemmPairTerms	135816645008494760
 BLAS.Float64.PMat.gemmPairTerms.congr_simp	5746069144703394968
 BLAS.Float64.PMat.gemmRowBlocks	13757538655628680448
 BLAS.Float64.PMat.gemmRowBlocks.congr_simp	157363553872155144
 BLAS.Float64.PMat.gemmTermBlocks	11610430274870767577
-BLAS.Float64.PMat.gemmTermBlocks.congr_simp	6477403867526922120
 BLAS.Float64.PMat.gemm_eq	2025651527235757839
 BLAS.Float64.PMat.getElem_def	8591222110847813180
 BLAS.Float64.PMat.getElem_gemm	7112026591075511837
@@ -4123,7 +3853,6 @@ BLAS.Float64.PMat.getElem_ofFn	16274477736301276051
 BLAS.Float64.PMat.index_lt	9131648391940250710
 BLAS.Float64.PMat.instGetElemProdNatFloatAndLtFstSnd
 BLAS.Float64.PMat.mk
-BLAS.Float64.PMat.mk.congr_simp	14224374072838133142
 BLAS.Float64.PMat.mk.inj	9571608125955925213
 BLAS.Float64.PMat.mk.injEq	320710519072347393
 BLAS.Float64.PMat.mk.noConfusion
@@ -4370,14 +4099,11 @@ BLAS.Float64.Vec.iamax
 BLAS.Float64.Vec.iamax!	10888957111887331501
 BLAS.Float64.Vec.iamax!_eq	6172061529448791491
 BLAS.Float64.Vec.iamax!_lt	15785462698676986034
-BLAS.Float64.Vec.iamax.congr_simp	17397762384566570645
 BLAS.Float64.Vec.iamax?
 BLAS.Float64.Vec.iamax?_eq_none_iff	2900688069563959620
 BLAS.Float64.Vec.iamax?_eq_some	1478369900147985323
 BLAS.Float64.Vec.iamaxLoop	16494785800786824435
-BLAS.Float64.Vec.iamaxLoop.congr_simp	8947804067937139968
 BLAS.Float64.Vec.iamaxStep
-BLAS.Float64.Vec.iamaxStep.congr_simp	3079257768899834319
 BLAS.Float64.Vec.idx_stride	5559620912086079222
 BLAS.Float64.Vec.inc
 BLAS.Float64.Vec.inc_axpby	10026738468847662371
@@ -4394,7 +4120,6 @@ BLAS.Float64.Vec.loop_idx	1931135167257123454
 BLAS.Float64.Vec.lowerPacked
 BLAS.Float64.Vec.lowerPacked_eq	14995941048962906233
 BLAS.Float64.Vec.mk
-BLAS.Float64.Vec.mk.congr_simp	3288024791745988505
 BLAS.Float64.Vec.mk.inj	2325189682635891788
 BLAS.Float64.Vec.mk.injEq	13626286472738459434
 BLAS.Float64.Vec.mk.noConfusion
@@ -4404,12 +4129,9 @@ BLAS.Float64.Vec.noConfusionType
 BLAS.Float64.Vec.nrm2	7645556919936694501
 BLAS.Float64.Vec.nrm2Finish
 BLAS.Float64.Vec.nrm2Loop	11830001830671022656
-BLAS.Float64.Vec.nrm2Loop.congr_simp	3225885006911082031
 BLAS.Float64.Vec.nrm2Step
-BLAS.Float64.Vec.nrm2Step.congr_simp	17908809194012562229
 BLAS.Float64.Vec.nrm2_eq	12396458001085457028
 BLAS.Float64.Vec.ofArray
-BLAS.Float64.Vec.ofArray.congr_simp	17282019299717077021
 BLAS.Float64.Vec.ofFn	1302998156896101350
 BLAS.Float64.Vec.ofList	6614618585051812299
 BLAS.Float64.Vec.ofStride?	12785028255765074948
@@ -4871,27 +4593,11 @@ BLASBench.reps	2398377018291684143
 BLASBench.run	18356455199033860851
 BLASBench.time	4350378740412675061
 BLASTest.addr	9056972774109332864
-HAppend.hAppend.hcongr_6	13039704102729110665
-HAppend.hAppend.hcongr_6	13039704102729110665
 Lean.Parser.Category.blasFactor	15904548592374302388
 Lean.Parser.Category.blasScalar	15904548592374302388
 Lean.Parser.Category.blasStmt	15904548592374302388
 Lean.Parser.Category.blasSum	15904548592374302388
 Lean.Parser.Category.blasSummand	15904548592374302388
-List.finRange.hcongr_1	2131491193445678743
-List.finRange.hcongr_1	2131491193445678743
-List.instAppend.hcongr_1	14249854944220245934
-List.instAppend.hcongr_1	14249854944220245934
-List.nil.hcongr_1	15268009715949606516
-List.nil.hcongr_1	15268009715949606516
-List.nil.hinj	6867352896622619967
-List.nil.hinj	6867352896622619967
-ScalarArray.Float32Array.runInPlaceThenOf.congr_simp	9382150311422863575
-ScalarArray.Float32Array.runInPlaceThenOf.congr_simp	9382150311422863575
-ScalarArray.Float64Array.runInPlaceThenOf.congr_simp	2540893246413578122
-ScalarArray.Float64Array.runInPlaceThenOf.congr_simp	2540893246413578122
 ScalarArray.Stride.Fits.injOn	16116844342905182213
 ScalarArray.Stride.Fits.injOn	16116844342905182213
-instHAppendOfAppend.hcongr_2	10754954813154040633
-instHAppendOfAppend.hcongr_2	10754954813154040633
 main	13776067808741510560
