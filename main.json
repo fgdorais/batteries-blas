@@ -2,9 +2,9 @@
  "schema": 1,
  "repo": "fgdorais/batteries-blas",
  "branch": "main",
- "sha": "ed52b8809cea1f4a5ca868d89ac41b1398d62582",
- "run": "https://github.com/fgdorais/batteries-blas/actions/runs/49948745302",
- "time": "2026-12-17T01:16:45+00:00",
+ "sha": "6c54d4eaf2498dc8b623cae6c8554071b63cd122",
+ "run": "https://github.com/fgdorais/batteries-blas/actions/runs/49954364482",
+ "time": "2026-12-17T01:54:29+00:00",
  "toolchain": "leanprover/lean4:v4.37.0",
  "packages": [
   {
@@ -191,8 +191,8 @@
   "BatteriesBLASTest.Util"
  ],
  "declarations": {
-  "count": 4575,
-  "sha256": "10a9d555ae8f8051079d1d7469c6f75b1090f54782d4e6f8f9ba5f889663ddcc",
+  "count": 7839,
+  "sha256": "be4254782b22f2121ffec0d1c1d8a4f22218f04a605d66001a4bd60ba9402ced",
   "file": "main.decls.txt"
  }
 }
