@@ -2,29 +2,29 @@
  "schema": 1,
  "repo": "fgdorais/batteries-blas",
  "branch": "nightly-testing",
- "sha": "fac78e839763ffff7c9a15f889054ce0b1224da0",
- "run": "https://github.com/fgdorais/batteries-blas/actions/runs/50477497858",
- "time": "2026-12-19T10:43:52+00:00",
+ "sha": "6579c03f29f06d81c19819d01131e1c322f3fc54",
+ "run": "https://github.com/fgdorais/batteries-blas/actions/runs/50505513675",
+ "time": "2026-12-19T15:46:21+00:00",
  "toolchain": "leanprover/lean4:nightly-2026-12-17",
  "packages": [
   {
    "name": "\u00abbatteries-complex-float\u00bb",
    "url": "https://github.com/fgdorais/batteries-complex-float",
-   "rev": "27149cd09a0a1c43e539df2a9cf7b346b840f76e",
+   "rev": "0d49f4383e5ee20d02ce63c5ff1ee2448a2b6c39",
    "inputRev": "nightly-testing",
    "subDir": null
   },
   {
    "name": "batteries",
    "url": "https://github.com/leanprover/downstream-lean4",
-   "rev": "b0533162a42af0d479e43a36e7c22f14384a7cbb",
+   "rev": "6cebfb4b5dd9915e1acfc2b4e244ede90e1a35a3",
    "inputRev": "green",
    "subDir": "batteries"
   },
   {
    "name": "\u00ablean4-scalar-arrays\u00bb",
    "url": "https://github.com/fgdorais/lean4-scalar-arrays",
-   "rev": "cd5979c3ad7eec19ee38f9b8786e02de79aa1909",
+   "rev": "47eca6b6279d6887def1b1747927e5d77df751f0",
    "inputRev": "nightly-testing",
    "subDir": null
   }
