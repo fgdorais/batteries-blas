@@ -9,7 +9,7 @@ leanOptions = { linter.missingDocs = true, linter.extra = true }
 [[require]]
 name = "lean4-scalar-arrays"
 git = "https://github.com/fgdorais/lean4-scalar-arrays"
-rev = "nightly-testing"
+rev = "47eca6b6279d6887def1b1747927e5d77df751f0"
 
 # As a Batteries cell, it builds against Batteries: `main` here, and the copy of Batteries in
 # leanprover/downstream-lean4 on the `nightly-testing` branch. `BatteriesBLASCompat` checks that
