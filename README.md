@@ -406,7 +406,8 @@ Level 2 and `gemm`, but the binaries then only run on CPUs like the one that bui
 ## Installation
 
 The library is a Batteries cell: it can be imported together with Batteries, and is kept in step
-with it. It depends on lean4-scalar-arrays, pinned to an exact release, on Batteries, and on
+with it. It depends on lean4-scalar-arrays, a Batteries half-cell whose branch of the same name it
+follows, on Batteries, and on
 [batteries-complex-float](https://github.com/fgdorais/batteries-complex-float), another Batteries
 cell, for the complex routines. `BatteriesBLASCompat` imports all of them, so that a clash of
 names fails the build. The `main` branch builds against Batteries `main` and its Lean toolchain,
