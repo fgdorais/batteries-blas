@@ -5,11 +5,11 @@ testDriver = "BatteriesBLASTest"
 # Linters that are off by default.
 leanOptions = { linter.missingDocs = true, linter.extra = true }
 
-# Pins an exact scalar-arrays release.
+# Follows scalar-arrays `main`, as lean4-random and lean4-mpn do, so that all cells agree on it.
 [[require]]
 name = "lean4-scalar-arrays"
 git = "https://github.com/fgdorais/lean4-scalar-arrays"
-rev = "v2.0.0"
+rev = "main"
 
 # As a Batteries cell, it builds against Batteries: `main` here, and the copy of Batteries in
 # leanprover/downstream-lean4 on the `nightly-testing` branch. `BatteriesBLASCompat` checks that
