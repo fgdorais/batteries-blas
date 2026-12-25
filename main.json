@@ -2,9 +2,9 @@
  "schema": 1,
  "repo": "fgdorais/batteries-blas",
  "branch": "main",
- "sha": "72dbcd92728c74b51f60f69a2c001c9b6de10ea9",
- "run": "https://github.com/fgdorais/batteries-blas/actions/runs/51660382989",
- "time": "2026-12-24T20:31:10+00:00",
+ "sha": "3ce14d0530c21029b27dd8ddf1287ac18023f97d",
+ "run": "https://github.com/fgdorais/batteries-blas/actions/runs/51725205180",
+ "time": "2026-12-25T04:51:59+00:00",
  "toolchain": "leanprover/lean4:v4.38.0-rc2",
  "packages": [
   {
@@ -24,8 +24,8 @@
   {
    "name": "\u00ablean4-scalar-arrays\u00bb",
    "url": "https://github.com/fgdorais/lean4-scalar-arrays",
-   "rev": "ef15f198ef3e5fefe3f9b45b89a25772f75b1809",
-   "inputRev": "v2.0.0",
+   "rev": "710f2b60d93cd5f01855f5ff252a99d47e0ad6ed",
+   "inputRev": "main",
    "subDir": null
   }
  ],
