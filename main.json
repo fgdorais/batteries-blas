@@ -2,15 +2,15 @@
  "schema": 1,
  "repo": "fgdorais/batteries-blas",
  "branch": "main",
- "sha": "0be31d6504df66db82c4e89e93a6c1f49bc197c2",
- "run": "https://github.com/fgdorais/batteries-blas/actions/runs/52194822295",
- "time": "2026-12-28T00:43:55+00:00",
+ "sha": "9875717c490391a6d684081fc927072bef3dc8a2",
+ "run": "https://github.com/fgdorais/batteries-blas/actions/runs/52247402420",
+ "time": "2026-12-28T07:39:33+00:00",
  "toolchain": "leanprover/lean4:v4.38.0-rc2",
  "packages": [
   {
    "name": "\u00abbatteries-complex-float\u00bb",
    "url": "https://github.com/fgdorais/batteries-complex-float",
-   "rev": "429b24d30b4a8fb4cdc9a9846b930ece0b73a49d",
+   "rev": "93271e8aa709f06de408d1b619f61efa5d91663c",
    "inputRev": "main",
    "subDir": null
   },
