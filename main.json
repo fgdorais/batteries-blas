@@ -2,9 +2,9 @@
  "schema": 1,
  "repo": "fgdorais/batteries-blas",
  "branch": "main",
- "sha": "6c3cae92c285e318268e20b5ca230c666aa718a2",
- "run": "https://github.com/fgdorais/batteries-blas/actions/runs/52879394383",
- "time": "2026-12-31T01:45:55+00:00",
+ "sha": "3e00a6e4f5961f3a700e37be960d4fbd8d9ff5ec",
+ "run": "https://github.com/fgdorais/batteries-blas/actions/runs/52944435500",
+ "time": "2026-12-31T10:15:30+00:00",
  "toolchain": "leanprover/lean4:v4.38.0-rc2",
  "packages": [
   {
@@ -17,7 +17,7 @@
   {
    "name": "batteries",
    "url": "https://github.com/leanprover-community/batteries",
-   "rev": "eef8c12b0b7b280ca285aaff98f05ba5ea6cc4ef",
+   "rev": "2aa3f12d3043cebbad9ab1eec1430d60641a1c2d",
    "inputRev": "main",
    "subDir": null
   },
