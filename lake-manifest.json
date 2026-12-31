@@ -5,7 +5,7 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "49f9b2c8337ff482de06438baeab5b4699efcd94",
+   "rev": "1fc4fef6d2708e821ac54a5ca355ce25a0ae9a95",
    "name": "«batteries-complex-float»",
    "manifestFile": "lake-manifest.json",
    "inputRev": "main",
