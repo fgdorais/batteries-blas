@@ -2,9 +2,9 @@
  "schema": 1,
  "repo": "fgdorais/batteries-blas",
  "branch": "nightly-testing",
- "sha": "0b012b4ec7881d39e1824b6b039286db3163eee7",
- "run": "https://github.com/fgdorais/batteries-blas/actions/runs/53270325448",
- "time": "2027-01-02T08:18:03+00:00",
+ "sha": "8da3bdf2cfc9a8fbc4b707be37dc9a18ebec6820",
+ "run": "https://github.com/fgdorais/batteries-blas/actions/runs/53321507430",
+ "time": "2027-01-02T16:04:00+00:00",
  "toolchain": "leanprover/lean4:nightly-2027-01-01",
  "packages": [
   {
